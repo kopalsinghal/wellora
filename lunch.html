@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lunch Recipes</title>
+
+    <link rel="stylesheet" href="lunch.css">
+</head>
+
+<body>
+    <div class="meal-switcher">
+
+    <button class="meal-switch-btn" onclick="toggleMeals()">
+        🍽 Change Meal
+    </button>
+
+    <div class="meal-menu" id="mealMenu">
+
+        <a href="index.html">
+            🏠 Home
+        </a>
+
+        <a href="breakfast.html">
+            ☀️ Breakfast
+        </a>
+
+        <a href="lunch.html" class="active">
+            🥗 Lunch
+        </a>
+
+        <a href="dinner.html">
+            🌙 Dinner
+        </a>
+
+        <a href="snack.html">
+            🍓 Snacks
+        </a>
+
+    </div>
+
+</div>
+
+    <main class="lunch-page">
+
+        <!-- ==============================
+             PAGE HEADING
+        =============================== -->
+
+        <section class="lunch-heading">
+
+            <span class="small-label">
+                MIDDAY MENU
+            </span>
+
+            <h1>
+                Lunch Recipes
+            </h1>
+
+            <p>
+                Fresh, flavorful and satisfying recipes
+                made to turn an ordinary lunch into
+                something special.
+            </p>
+
+        </section>
+
+
+        <!-- ==============================
+             RECIPE GRID
+        =============================== -->
+
+        <section class="recipe-section">
+
+            <div class="recipe-grid">
+
+
+                <!-- Recipe 1 -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="paneer-rice-bowl.jpg"
+                            alt="Paneer rice bowl"
+                        >
+
+                        <span class="recipe-time">
+                            25 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            HIGH PROTEIN
+                        </span>
+
+                        <h2>
+                            Paneer Rice Bowl
+                        </h2>
+
+                        <p>
+                            Grilled paneer served over fluffy rice
+                            with crunchy vegetables and a fresh
+                            yogurt dressing.
+                        </p>
+
+                        <a href="paneer-rice-bowl.html">
+                            View Recipe
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Recipe 2 -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="buddha-bowl.jpg"
+                            alt="Vegetable Buddha bowl"
+                        >
+
+                        <span class="recipe-time">
+                            20 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            HEALTHY
+                        </span>
+
+                        <h2>
+                            Green Buddha Bowl
+                        </h2>
+
+                        <p>
+                            A colorful bowl packed with grains,
+                            fresh vegetables, chickpeas and
+                            creamy dressing.
+                        </p>
+
+                        <a href="buddha-bowl.html">
+                            View Recipe
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Recipe 3 -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="shahi-paneer.jpg"
+                            alt="Shahi paneer with naan"
+                        >
+
+                        <span class="recipe-time">
+                            35 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            INDIAN CLASSIC
+                        </span>
+
+                        <h2>
+                            Shahi Paneer & Naan
+                        </h2>
+
+                        <p>
+                            Soft paneer cooked in a rich,
+                            creamy tomato and cashew gravy,
+                            served with warm naan.
+                        </p>
+
+                        <a href="shahi-paneer.html">
+                            View Recipe
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Recipe 4 -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="dal-rice.jpg"
+                            alt="Dal tadka and jeera rice"
+                        >
+
+                        <span class="recipe-time">
+                            30 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            COMFORT FOOD
+                        </span>
+
+                        <h2>
+                            Dal Tadka & Jeera Rice
+                        </h2>
+
+                        <p>
+                            Creamy yellow dal finished with
+                            aromatic spices and served with
+                            fragrant cumin rice.
+                        </p>
+
+                        <a href="dal-rice.html">
+                            View Recipe
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Recipe 5 -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="chickpea-salad.jpg"
+                            alt="Fresh chickpea salad"
+                        >
+
+                        <span class="recipe-time">
+                            15 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            FRESH & LIGHT
+                        </span>
+
+                        <h2>
+                            Chickpea Garden Salad
+                        </h2>
+
+                        <p>
+                            Protein-rich chickpeas tossed with
+                            cucumber, tomatoes, herbs and
+                            lemon dressing.
+                        </p>
+
+                        <a href="chickpea-salad.html">
+                            View Recipe
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Recipe 6 -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="vegetable-biryani.jpg"
+                            alt="Vegetable biryani"
+                        >
+
+                        <span class="recipe-time">
+                            40 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            INDIAN
+                        </span>
+
+                        <h2>
+                            Vegetable Biryani
+                        </h2>
+
+                        <p>
+                            Fragrant basmati rice layered with
+                            colorful vegetables and aromatic
+                            Indian spices.
+                        </p>
+
+                        <a href="vegetable-biryani.html">
+                            View Recipe
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Recipe 7 -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="rajma-rice.jpg"
+                            alt="Rajma rice"
+                        >
+
+                        <span class="recipe-time">
+                            35 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            HOMESTYLE
+                        </span>
+
+                        <h2>
+                            Rajma & Rice
+                        </h2>
+
+                        <p>
+                            Comforting kidney bean curry with
+                            warm spices served alongside
+                            fluffy steamed rice.
+                        </p>
+
+                        <a href="rajma-rice.html">
+                            View Recipe
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Recipe 8 -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="palak-paneer.jpg"
+                            alt="Palak paneer"
+                        >
+
+                        <span class="recipe-time">
+                            30 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            VEGETARIAN
+                        </span>
+
+                        <h2>
+                            Creamy Palak Paneer
+                        </h2>
+
+                        <p>
+                            Soft paneer cubes simmered in a
+                            vibrant spinach gravy with warming
+                            Indian spices.
+                        </p>
+
+                        <a href="palak-paneer.html">
+                            View Recipe
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Recipe 9 -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="paneer-wrap.jpg"
+                            alt="Grilled paneer wrap"
+                        >
+
+                        <span class="recipe-time">
+                            18 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            QUICK LUNCH
+                        </span>
+
+                        <h2>
+                            Grilled Paneer Wrap
+                        </h2>
+
+                        <p>
+                            Spiced grilled paneer wrapped with
+                            crunchy vegetables and a creamy
+                            mint sauce.
+                        </p>
+
+                        <a href="paneer-wrap.html">
+                            View Recipe
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+    </main>
+    <script>
+
+function toggleMeals() {
+
+    const menu = document.getElementById("mealMenu");
+
+    menu.classList.toggle("show");
+
+}
+
+</script>
+
+</body>
+
+</html>
+

@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dinner Recipes</title>
+
+    <link rel="stylesheet" href="dinner.css">
+</head>
+
+<body>
+    <div class="meal-switcher">
+
+    <button class="meal-switch-btn" onclick="toggleMeals()">
+        🍽 Change Meal
+    </button>
+
+    <div class="meal-menu" id="mealMenu">
+
+        <a href="index.html">
+            🏠 Home
+        </a>
+
+        <a href="breakfast.html">
+            ☀️ Breakfast
+        </a>
+
+        <a href="lunch.html">
+            🥗 Lunch
+        </a>
+
+        <a href="dinner.html" class="active">
+            🌙 Dinner
+        </a>
+
+        <a href="snack.html">
+            🍓 Snacks
+        </a>
+
+    </div>
+
+</div>
+
+    <main class="dinner-page">
+
+        <!-- ==============================
+             PAGE HEADING
+        =============================== -->
+
+        <section class="dinner-heading">
+
+            <span class="small-label">
+                EVENING MENU
+            </span>
+
+            <h1>
+                Dinner Recipes
+            </h1>
+
+            <p>
+                Cozy, flavorful and comforting recipes
+                to make every evening feel a little more special.
+            </p>
+
+        </section>
+
+
+        <!-- ==============================
+             RECIPE GRID
+        =============================== -->
+
+        <section class="recipe-section">
+
+            <div class="recipe-grid">
+
+
+                <!-- 1. Paneer Butter Masala -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="paneer-butter-masala.jpg"
+                            alt="Paneer butter masala"
+                        >
+
+                        <span class="recipe-time">
+                            30 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            INDIAN CLASSIC
+                        </span>
+
+                        <h2>
+                            Paneer Butter Masala
+                        </h2>
+
+                        <p>
+                            Soft paneer simmered in a rich,
+                            creamy tomato gravy with aromatic
+                            Indian spices.
+                        </p>
+
+                        <a href="#">
+                            View Recipe
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 2. Dal Makhani -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="dal-makhani.jpg"
+                            alt="Dal makhani"
+                        >
+
+                        <span class="recipe-time">
+                            40 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            COMFORT FOOD
+                        </span>
+
+                        <h2>
+                            Dal Makhani
+                        </h2>
+
+                        <p>
+                            Slow-cooked black lentils finished
+                            with butter and cream for a rich,
+                            comforting dinner.
+                        </p>
+
+                        <a href="#">
+                            View Recipe
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 3. Vegetable Korma -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="vegetable-korma.jpg"
+                            alt="Vegetable korma"
+                        >
+
+                        <span class="recipe-time">
+                            35 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            VEGETARIAN
+                        </span>
+
+                        <h2>
+                            Vegetable Korma
+                        </h2>
+
+                        <p>
+                            Colorful vegetables cooked in a
+                            creamy, mildly spiced coconut and
+                            cashew sauce.
+                        </p>
+
+                        <a href="#">
+                            View Recipe
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 4. Jeera Rice & Curry -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="jeera-rice-curry.jpg"
+                            alt="Jeera rice with curry"
+                        >
+
+                        <span class="recipe-time">
+                            25 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            HOMESTYLE
+                        </span>
+
+                        <h2>
+                            Jeera Rice & Curry
+                        </h2>
+
+                        <p>
+                            Fragrant cumin rice paired with a
+                            comforting vegetable curry for a
+                            simple and satisfying dinner.
+                        </p>
+
+                        <a href="#">
+                            View Recipe
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 5. Tandoori Paneer -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="tandoori-paneer.jpg"
+                            alt="Tandoori paneer"
+                        >
+
+                        <span class="recipe-time">
+                            30 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            HIGH PROTEIN
+                        </span>
+
+                        <h2>
+                            Tandoori Paneer
+                        </h2>
+
+                        <p>
+                            Smoky grilled paneer marinated with
+                            yogurt, herbs and warming spices,
+                            served with fresh salad.
+                        </p>
+
+                        <a href="#">
+                            View Recipe
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 6. Vegetable Pulao -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="vegetable-pulao.jpg"
+                            alt="Vegetable pulao"
+                        >
+
+                        <span class="recipe-time">
+                            25 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            QUICK DINNER
+                        </span>
+
+                        <h2>
+                            Vegetable Pulao
+                        </h2>
+
+                        <p>
+                            Fragrant basmati rice cooked with
+                            colorful vegetables and delicate
+                            whole spices.
+                        </p>
+
+                        <a href="#">
+                            View Recipe
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 7. Malai Kofta -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="malai-kofta.jpg"
+                            alt="Malai kofta"
+                        >
+
+                        <span class="recipe-time">
+                            45 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            SPECIAL DINNER
+                        </span>
+
+                        <h2>
+                            Malai Kofta
+                        </h2>
+
+                        <p>
+                            Soft paneer and potato koftas served
+                            in a silky, creamy tomato gravy with
+                            fragrant spices.
+                        </p>
+
+                        <a href="#">
+                            View Recipe
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 8. Chole & Naan -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="chole-naan.jpg"
+                            alt="Chole with naan"
+                        >
+
+                        <span class="recipe-time">
+                            35 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            NORTH INDIAN
+                        </span>
+
+                        <h2>
+                            Chole & Naan
+                        </h2>
+
+                        <p>
+                            Spiced chickpea curry served with
+                            warm, fluffy naan and fresh onions
+                            on the side.
+                        </p>
+
+                        <a href="#">
+                            View Recipe
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 9. Paneer Tikka Wrap -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="paneer-tikka-wrap.jpg"
+                            alt="Paneer tikka wrap"
+                        >
+
+                        <span class="recipe-time">
+                            20 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            QUICK & EASY
+                        </span>
+
+                        <h2>
+                            Paneer Tikka Wrap
+                        </h2>
+
+                        <p>
+                            Spiced paneer, crunchy vegetables
+                            and mint chutney wrapped together
+                            in a soft flatbread.
+                        </p>
+
+                        <a href="#">
+                            View Recipe
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>

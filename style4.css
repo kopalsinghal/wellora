@@ -1,0 +1,230 @@
+/* =========================
+        RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:"Poppins",sans-serif;
+    background:linear-gradient(135deg,#f4fff7,#edf8f0);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+}
+
+/* =========================
+        STEP 3
+========================= */
+
+#step3{
+    width:100%;
+    max-width:760px;
+    background:#fff;
+    padding:45px;
+    border-radius:25px;
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+}
+
+#step3 h2{
+    text-align:center;
+    color:#38b000;
+    font-size:18px;
+    margin-bottom:30px;
+}
+
+#step3 h3{
+    font-size:24px;
+    color:#222;
+    margin-bottom:20px;
+}
+
+/* Hide Radio Buttons */
+
+input[type="radio"]{
+    display:none;
+}
+
+/* =========================
+      CALORIE CARDS
+========================= */
+
+.calorie-container{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+    margin-bottom:45px;
+}
+
+.calorie-card{
+    position:relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    min-height:110px;
+    padding:20px;
+    background:#f6faf7;
+    border:2px solid transparent;
+    border-radius:18px;
+    font-size:18px;
+    font-weight:600;
+    color:#333;
+    cursor:pointer;
+    transition:.3s;
+    box-shadow:0 8px 18px rgba(0,0,0,.05);
+}
+
+.calorie-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 12px 25px rgba(0,0,0,.08);
+}
+
+/* Selected Card */
+
+input[name="calorie"]:checked + .calorie-card{
+    background:#38b000;
+    color:#fff;
+    border:2px solid #2d6a4f;
+}
+
+/* Tick */
+
+input[name="calorie"]:checked + .calorie-card::after{
+    content:"✓";
+    position:absolute;
+    top:12px;
+    right:12px;
+    width:28px;
+    height:28px;
+    border-radius:50%;
+    background:#fff;
+    color:#38b000;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:16px;
+    font-weight:bold;
+}
+
+/* =========================
+      PROTEIN BUTTONS
+========================= */
+
+.protein-container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.protein-btn{
+    position:relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-width:150px;
+    padding:16px 30px;
+    background:#edf7ef;
+    border:2px solid transparent;
+    border-radius:50px;
+    font-size:18px;
+    font-weight:600;
+    color:#2d6a4f;
+    cursor:pointer;
+    transition:.3s;
+    box-shadow:0 8px 18px rgba(0,0,0,.05);
+}
+
+.protein-btn:hover{
+    transform:translateY(-4px);
+}
+
+/* Selected */
+
+input[name="protein"]:checked + .protein-btn{
+    background:#2d6a4f;
+    color:#fff;
+    border:2px solid #1f513b;
+}
+
+/* Tick */
+
+input[name="protein"]:checked + .protein-btn::after{
+    content:"✓";
+    position:absolute;
+    top:-8px;
+    right:-8px;
+    width:24px;
+    height:24px;
+    border-radius:50%;
+    background:#fff;
+    color:#38b000;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:14px;
+    font-weight:bold;
+    box-shadow:0 3px 10px rgba(0,0,0,.15);
+}
+
+/* =========================
+        NEXT BUTTON
+========================= */
+
+.next-btn-container{
+    margin-top:50px;
+    text-align:center;
+}
+
+#nextBtn{
+    border:none;
+    outline:none;
+    padding:16px 55px;
+    background:#38b000;
+    color:#fff;
+    border-radius:50px;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+    box-shadow:0 10px 20px rgba(56,176,0,.25);
+}
+
+#nextBtn:hover{
+    background:#2d6a4f;
+    transform:translateY(-3px);
+}
+
+/* =========================
+        RESPONSIVE
+========================= */
+
+@media(max-width:650px){
+
+    #step3{
+        padding:30px 20px;
+    }
+
+    .calorie-container{
+        grid-template-columns:1fr;
+    }
+
+    .protein-container{
+        flex-direction:column;
+    }
+
+    .protein-btn{
+        width:100%;
+    }
+
+    #step3 h3{
+        font-size:21px;
+    }
+
+}

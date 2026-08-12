@@ -1,0 +1,866 @@
+/* =========================================================
+   DINNER RECIPES
+   WARM BURGUNDY / WINE THEME
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fcf8f8;
+    color: #38272b;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* =========================================================
+   PAGE
+========================================================= */
+
+.dinner-page {
+    width: 90%;
+    max-width: 1280px;
+
+    margin: 0 auto;
+
+    padding: 90px 0 120px;
+}
+
+
+/* =========================================================
+   HEADING
+========================================================= */
+
+.dinner-heading {
+    max-width: 850px;
+
+    margin: 0 auto 75px;
+
+    text-align: center;
+}
+
+
+/* TOP LABEL */
+
+.small-label {
+    display: inline-block;
+
+    color: #914c5c;
+
+    font-size: 25px;
+
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 17px;
+
+    position: relative;
+}
+
+
+/* Decorative lines */
+
+.small-label::before,
+.small-label::after {
+    content: "";
+
+    display: inline-block;
+
+    width: 25px;
+
+    height: 1px;
+
+    background: #d0a9b1;
+
+    vertical-align: middle;
+
+    margin: 0 10px;
+}
+
+
+/* MAIN HEADING */
+
+.dinner-heading h1 {
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: clamp(52px, 6vw, 82px);
+
+    font-weight: 500;
+
+    line-height: 0.98;
+
+    letter-spacing: -2px;
+
+    color: #38272b;
+
+    margin-bottom: 22px;
+}
+
+
+/* SUBHEADING */
+
+.dinner-heading p {
+    max-width: 620px;
+
+    margin: 0 auto;
+
+    color: #7d7073;
+
+    font-size: 22px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   RECIPE GRID
+========================================================= */
+
+.recipe-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 30px;
+
+    align-items: start;
+}
+
+
+/* =========================================================
+   RECIPE CARD
+========================================================= */
+
+.recipe-card {
+    position: relative;
+
+    background: #ffffff;
+
+    border: 1px solid #eadfe1;
+
+    border-radius: 28px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 8px 25px rgba(70, 35, 45, 0.045);
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease,
+        border-color 0.4s ease;
+}
+
+
+/* Hover */
+
+.recipe-card:hover {
+    transform: translateY(-9px);
+
+    border-color: #d6b5bd;
+
+    box-shadow:
+        0 25px 55px rgba(70, 35, 45, 0.13);
+}
+
+
+/* =========================================================
+   IMAGE
+========================================================= */
+
+.recipe-card-image {
+    position: relative;
+
+    width: 100%;
+
+    height: 300px;
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ead9dd,
+            #f8f1f2
+        );
+}
+
+
+/* Image */
+
+.recipe-card-image img {
+    display: block;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    transition:
+        transform 0.7s cubic-bezier(.2,.7,.2,1),
+        filter 0.5s ease;
+}
+
+
+/* Image hover */
+
+.recipe-card:hover .recipe-card-image img {
+    transform: scale(1.08);
+
+    filter: saturate(1.06);
+}
+
+
+/* Image overlay */
+
+.recipe-card-image::after {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            to top,
+            rgba(55, 25, 32, 0.27),
+            transparent 45%
+        );
+
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   TIME BADGE
+========================================================= */
+
+.recipe-time {
+    position: absolute;
+
+    z-index: 2;
+
+    right: 17px;
+
+    top: 17px;
+
+    background: rgba(255, 248, 249, 0.95);
+
+    color: #5b3740;
+
+    padding: 9px 14px;
+
+    border-radius: 30px;
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.2px;
+
+    box-shadow:
+        0 7px 20px rgba(60, 25, 35, 0.12);
+
+    backdrop-filter: blur(8px);
+}
+
+
+/* =========================================================
+   CARD CONTENT
+========================================================= */
+
+.recipe-card-content {
+    padding: 29px 28px 31px;
+
+    position: relative;
+}
+
+
+/* CATEGORY */
+
+.recipe-category {
+    display: inline-block;
+
+    color: #914c5c;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.8px;
+
+    margin-bottom: 9px;
+}
+
+
+/* RECIPE TITLE */
+
+.recipe-card-content h2 {
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 32px;
+
+    font-weight: 500;
+
+    line-height: 1.12;
+
+    color: #38272b;
+
+    margin-bottom: 12px;
+
+    letter-spacing: -0.3px;
+}
+
+
+/* DESCRIPTION */
+
+.recipe-card-content p {
+    color: #7d7073;
+
+    font-size: 18px;
+
+    line-height: 1.7;
+
+    margin-bottom: 24px;
+
+    max-width: 390px;
+}
+
+
+/* =========================================================
+   CREATIVE VIEW RECIPE BUTTON
+========================================================= */
+
+.recipe-card-content a {
+    position: relative;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 11px;
+
+    color: #38272b;
+
+    font-size: 17px;
+
+    font-weight: 700;
+
+    padding: 11px 17px;
+
+    border: 1px solid #d8c4c9;
+
+    border-radius: 50px;
+
+    overflow: hidden;
+
+    isolation: isolate;
+
+    text-decoration: none;
+
+    transition:
+        color 0.35s ease,
+        border-color 0.35s ease,
+        transform 0.35s ease;
+}
+
+
+/* Burgundy fill */
+
+.recipe-card-content a::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: #914c5c;
+
+    transform: translateX(-105%);
+
+    transition: transform 0.35s ease;
+
+    z-index: -1;
+}
+
+
+/* Arrow */
+
+.recipe-card-content a::after {
+    content: "↗";
+
+    font-size: 20px;
+
+    transition:
+        transform 0.35s ease;
+}
+
+
+/* Hover */
+
+.recipe-card-content a:hover {
+    color: #ffffff;
+
+    border-color: #914c5c;
+
+    transform: translateX(4px);
+}
+
+
+.recipe-card-content a:hover::before {
+    transform: translateX(0);
+}
+
+
+.recipe-card-content a:hover::after {
+    transform: translate(3px, -3px);
+}
+
+
+/* =========================================================
+   EDITORIAL CARD 4
+========================================================= */
+
+.recipe-card:nth-child(4) {
+    grid-column: span 2;
+
+    display: grid;
+
+    grid-template-columns: 1.12fr 0.88fr;
+
+    min-height: 360px;
+}
+
+
+.recipe-card:nth-child(4) .recipe-card-image {
+    height: 100%;
+
+    min-height: 360px;
+}
+
+
+.recipe-card:nth-child(4) .recipe-card-content {
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    padding: 40px;
+}
+
+
+.recipe-card:nth-child(4) .recipe-card-content h2 {
+    font-size: 38px;
+}
+
+
+/* =========================================================
+   EDITORIAL CARD 7
+========================================================= */
+
+.recipe-card:nth-child(7) {
+    grid-column: span 2;
+
+    display: grid;
+
+    grid-template-columns: 0.88fr 1.12fr;
+
+    min-height: 360px;
+}
+
+
+.recipe-card:nth-child(7) .recipe-card-image {
+    order: 2;
+
+    height: 100%;
+
+    min-height: 360px;
+}
+
+
+.recipe-card:nth-child(7) .recipe-card-content {
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    padding: 40px;
+}
+
+
+.recipe-card:nth-child(7) .recipe-card-content h2 {
+    font-size: 34px;
+}
+
+
+/* =========================================================
+   SUBTLE CARD EFFECT
+========================================================= */
+
+.recipe-card::before {
+    content: "";
+
+    position: absolute;
+
+    z-index: 3;
+
+    left: 20px;
+
+    top: 20px;
+
+    width: 27px;
+
+    height: 27px;
+
+    background: rgba(255, 255, 255, 0.9);
+
+    border-radius: 50%;
+
+    opacity: 0;
+
+    transform: translateY(-5px);
+
+    transition: 0.3s ease;
+}
+
+
+.recipe-card:hover::before {
+    opacity: 1;
+
+    transform: translateY(0);
+}
+
+
+/* =========================================================
+   ALTERNATING CARD BACKGROUNDS
+========================================================= */
+
+.recipe-card:nth-child(3n + 2) {
+    background: #fffdfd;
+}
+
+.recipe-card:nth-child(3n + 3) {
+    background: #fdf8f9;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1050px) {
+
+    .dinner-page {
+        width: 92%;
+
+        padding-top: 70px;
+    }
+
+    .recipe-grid {
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 24px;
+    }
+
+    .recipe-card:nth-child(4),
+    .recipe-card:nth-child(7) {
+        grid-column: span 1;
+
+        display: block;
+
+        min-height: 0;
+    }
+
+    .recipe-card:nth-child(4) .recipe-card-image,
+    .recipe-card:nth-child(7) .recipe-card-image {
+        height: 300px;
+
+        min-height: 0;
+    }
+
+    .recipe-card:nth-child(4) .recipe-card-content,
+    .recipe-card:nth-child(7) .recipe-card-content {
+        display: block;
+
+        padding: 29px 28px 31px;
+    }
+
+    .recipe-card:nth-child(4) .recipe-card-content h2,
+    .recipe-card:nth-child(7) .recipe-card-content h2 {
+        font-size: 32px;
+    }
+
+    .recipe-card:nth-child(7) .recipe-card-image {
+        order: initial;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 650px) {
+
+    .dinner-page {
+        width: 92%;
+
+        padding: 60px 0 80px;
+    }
+
+    .dinner-heading {
+        margin-bottom: 48px;
+    }
+
+    .dinner-heading h1 {
+        font-size: 53px;
+
+        letter-spacing: -1.5px;
+    }
+
+    .dinner-heading p {
+        font-size: 18px;
+
+        line-height: 1.7;
+    }
+
+
+    .small-label::before,
+    .small-label::after {
+        width: 15px;
+
+        margin: 0 6px;
+    }
+
+
+    /* Grid */
+
+    .recipe-grid {
+        grid-template-columns: 1fr;
+
+        gap: 22px;
+    }
+
+
+    /* Cards */
+
+    .recipe-card {
+        border-radius: 23px;
+    }
+
+
+    .recipe-card-image,
+    .recipe-card:nth-child(4) .recipe-card-image,
+    .recipe-card:nth-child(7) .recipe-card-image {
+        height: 275px;
+
+        min-height: 0;
+    }
+
+
+    .recipe-card-content,
+    .recipe-card:nth-child(4) .recipe-card-content,
+    .recipe-card:nth-child(7) .recipe-card-content {
+        padding: 24px;
+    }
+
+
+    .recipe-card-content h2,
+    .recipe-card:nth-child(4) .recipe-card-content h2,
+    .recipe-card:nth-child(7) .recipe-card-content h2 {
+        font-size: 30px;
+    }
+
+
+    .recipe-card-content p {
+        font-size: 16px;
+
+        margin-bottom: 19px;
+    }
+
+
+    /* Editorial cards become normal */
+
+    .recipe-card:nth-child(4),
+    .recipe-card:nth-child(7) {
+        display: block;
+
+        grid-column: span 1;
+    }
+
+
+    .recipe-card:nth-child(7) .recipe-card-image {
+        order: initial;
+    }
+}
+
+
+/* =========================================================
+   SMALL PHONES
+========================================================= */
+
+@media (max-width: 400px) {
+
+    .dinner-page {
+        padding-top: 45px;
+    }
+
+    .dinner-heading h1 {
+        font-size: 47px;
+    }
+
+    .recipe-card-image {
+        height: 240px;
+    }
+
+    .recipe-card-content h2 {
+        font-size: 28px;
+    }
+
+    .recipe-card-content p {
+        font-size: 15px;
+    }
+}
+/* =========================================================
+   CHANGE MEAL MENU
+========================================================= */
+
+.meal-switcher {
+    position: absolute;
+    top: 30px;
+    right: 5%;
+    z-index: 1000;
+}
+
+.meal-switch-btn {
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    background: rgba(255, 255, 255, 0.9);
+    color: #555;
+
+    padding: 13px 22px;
+    border-radius: 50px;
+
+    font-size: 17px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+
+    transition: all 0.3s ease;
+}
+
+.meal-switch-btn:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+
+/* DROPDOWN */
+
+.meal-menu {
+    position: absolute;
+
+    top: 58px;
+    right: 0;
+
+    width: 190px;
+
+    padding: 9px;
+
+    background: white;
+
+    border-radius: 18px;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform: translateY(-10px);
+
+    transition: all 0.25s ease;
+}
+
+
+/* WHEN OPEN */
+
+.meal-menu.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+
+/* MENU LINKS */
+
+.meal-menu a {
+    display: block;
+
+    padding: 13px 15px;
+
+    border-radius: 12px;
+
+    color: #555;
+
+    text-decoration: none;
+
+    font-size: 17px;
+    font-weight: 600;
+
+    transition: all 0.25s ease;
+}
+
+.meal-menu a:hover {
+    background: #f3f3f3;
+
+    transform: translateX(4px);
+}
+
+
+/* CURRENT PAGE */
+
+.meal-menu a.active {
+    background: #eeeeee;
+
+    font-weight: 800;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .meal-switcher {
+        top: 20px;
+        right: 5%;
+    }
+
+    .meal-switch-btn {
+        padding: 10px 15px;
+        font-size: 15px;
+    }
+
+    .meal-menu {
+        width: 175px;
+    }
+
+    .meal-menu a {
+        font-size: 16px;
+        padding: 11px 13px;
+    }
+}

@@ -1,0 +1,466 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Snack Recipes</title>
+
+    <link rel="stylesheet" href="snack.css">
+</head>
+
+<body>
+<div class="meal-switcher">
+
+    <button class="meal-switch-btn" onclick="toggleMeals()">
+        🍽 Change Meal
+    </button>
+
+    <div class="meal-menu" id="mealMenu">
+
+        <a href="index.html">
+            🏠 Home
+        </a>
+
+        <a href="breakfast.html">
+            ☀️ Breakfast
+        </a>
+
+        <a href="lunch.html">
+            🥗 Lunch
+        </a>
+
+        <a href="dinner.html">
+            🌙 Dinner
+        </a>
+
+        <a href="snack.html" class="active">
+            🍓 Snacks
+        </a>
+
+    </div>
+
+</div>
+    <main class="snack-page">
+
+        <!-- ==============================
+             PAGE HEADING
+        =============================== -->
+
+        <section class="snack-heading">
+
+            <span class="small-label">
+                LITTLE BITES
+            </span>
+
+            <h1>
+                Snack Recipes
+            </h1>
+
+            <p>
+                Quick, colorful and delicious little bites
+                for whenever you need something satisfying.
+            </p>
+
+        </section>
+
+
+        <!-- ==============================
+             RECIPE GRID
+        =============================== -->
+
+        <section class="recipe-section">
+
+            <div class="recipe-grid">
+
+
+                <!-- 1. Masala Corn Cups -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="images/masala-corn.jpg"
+                            alt="Masala corn cups"
+                        >
+
+                        <span class="recipe-time">
+                            10 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            QUICK BITE
+                        </span>
+
+                        <h2>
+                            Masala Corn Cups
+                        </h2>
+
+                        <p>
+                            Sweet corn tossed with butter,
+                            lime, herbs and a delicious blend
+                            of warming spices.
+                        </p>
+
+                        <a href="#">
+                            View Recipe
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 2. Paneer Tikka Bites -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="images/paneer-tikka-bites.jpg"
+                            alt="Paneer tikka bites"
+                        >
+
+                        <span class="recipe-time">
+                            20 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            HIGH PROTEIN
+                        </span>
+
+                        <h2>
+                            Paneer Tikka Bites
+                        </h2>
+
+                        <p>
+                            Golden pieces of spiced paneer
+                            grilled until lightly charred
+                            and perfectly tender.
+                        </p>
+
+                        <a href="#">
+                            View Recipe
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 3. Vegetable Sandwich -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="images/vegetable-sandwich.jpg"
+                            alt="Vegetable sandwich"
+                        >
+
+                        <span class="recipe-time">
+                            15 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            EVERYDAY FAVORITE
+                        </span>
+
+                        <h2>
+                            Garden Veggie Sandwich
+                        </h2>
+
+                        <p>
+                            Fresh vegetables, creamy spread
+                            and herbs layered between toasted
+                            slices of bread.
+                        </p>
+
+                        <a href="#">
+                            View Recipe
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 4. Aloo Chaat -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="images/aloo-chaat.jpg"
+                            alt="Aloo chaat"
+                        >
+
+                        <span class="recipe-time">
+                            15 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            INDIAN STREET FOOD
+                        </span>
+
+                        <h2>
+                            Tangy Aloo Chaat
+                        </h2>
+
+                        <p>
+                            Crispy potatoes topped with yogurt,
+                            chutneys, fresh coriander and a
+                            sprinkle of chaat masala.
+                        </p>
+
+                        <a href="#">
+                            View Recipe
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 5. Fruit Yogurt Parfait -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="images/fruit-yogurt-parfait.jpg"
+                            alt="Fruit and yogurt parfait"
+                        >
+
+                        <span class="recipe-time">
+                            8 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            FRESH & LIGHT
+                        </span>
+
+                        <h2>
+                            Fruit Yogurt Parfait
+                        </h2>
+
+                        <p>
+                            Creamy yogurt layered with fresh
+                            seasonal fruits, crunchy granola
+                            and a touch of honey.
+                        </p>
+
+                        <a href="#">
+                            View Recipe
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 6. Potato Wedges -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="images/potato-wedges.jpg"
+                            alt="Crispy potato wedges"
+                        >
+
+                        <span class="recipe-time">
+                            25 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            CRISPY FAVORITE
+                        </span>
+
+                        <h2>
+                            Crispy Potato Wedges
+                        </h2>
+
+                        <p>
+                            Golden potato wedges seasoned with
+                            herbs and spices, served with a
+                            creamy dipping sauce.
+                        </p>
+
+                        <a href="#">
+                            View Recipe
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 7. Hummus Platter -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="images/hummus-veggie-platter.jpg"
+                            alt="Hummus and vegetable platter"
+                        >
+
+                        <span class="recipe-time">
+                            12 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            HEALTHY SNACK
+                        </span>
+
+                        <h2>
+                            Hummus & Veggie Platter
+                        </h2>
+
+                        <p>
+                            Creamy hummus served with crisp
+                            carrots, cucumber, bell peppers
+                            and warm pita bread.
+                        </p>
+
+                        <a href="#">
+                            View Recipe
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 8. Cheese Chilli Toast -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="images/cheese-chilli-toast.jpg"
+                            alt="Cheese chilli toast"
+                        >
+
+                        <span class="recipe-time">
+                            12 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            COMFORT BITE
+                        </span>
+
+                        <h2>
+                            Cheese Chilli Toast
+                        </h2>
+
+                        <p>
+                            Crispy toast topped with melted
+                            cheese, colorful peppers, herbs
+                            and a hint of chilli.
+                        </p>
+
+                        <a href="#">
+                            View Recipe
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 9. Makhana Chaat -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="images/makhana-chaat.jpg"
+                            alt="Makhana chaat"
+                        >
+
+                        <span class="recipe-time">
+                            15 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            LIGHT SNACK
+                        </span>
+
+                        <h2>
+                            Crunchy Makhana Chaat
+                        </h2>
+
+                        <p>
+                            Roasted makhana tossed with fresh
+                            vegetables, herbs, lemon and
+                            aromatic spices.
+                        </p>
+
+                        <a href="#">
+                            View Recipe
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
+

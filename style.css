@@ -1,0 +1,1529 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+
+    height: 100vh;
+
+    background: linear-gradient(135deg,
+            #FFF8EE 0%,
+            #FFFFFF 40%,
+            #FFFFFF 100%);
+
+    overflow: hidden;
+
+    font-family: 'Poppins', sans-serif;
+
+}
+
+.tag {
+    background: rgb(255, 235, 183);
+    border-radius: 5%;
+    font-size: smaller;
+}
+
+.hero-content {
+    width: 45%;
+}
+
+.hero-content h1 {
+
+    font-size: 70px;
+
+    line-height: 75px;
+
+    color: #202040;
+
+    font-weight: 700;
+}
+
+.blueh2 {
+
+    background: linear-gradient(90deg,
+            #5B4BFF,
+            #8B5CF6,
+            #A855F7);
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-content p {
+
+    margin-top: 25px;
+
+    font-size: 18px;
+
+    color: #6B7280;
+
+    line-height: 30px;
+}
+
+.hero-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 85%;
+
+    margin: 80px auto;
+}
+
+.hero-image {
+
+    width: 70%;
+
+    display: flex;
+
+    justify-content: center;
+    box-shadow: #8B5CF6;
+
+}
+
+.hero-image img {
+    width: 580px;
+
+
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+
+    0% {
+        transform: translateY(0);
+        transform: rotate(-45deg);
+    }
+
+    50% {
+        transform: translateY(-15px);
+        
+        transform: scale(1.5);
+        
+    }
+
+    100% {
+        transform: translateY(0);
+        transform: rotate(45deg);
+    }
+}
+
+.hero-image img {
+
+    width: 480px;
+
+    transition: 0.4s;
+}
+
+.hero-image img:hover {
+
+    transform: scale(1.05);
+}
+
+.start-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 40px;
+
+    padding: 14px 14px 14px 26px;
+
+    background: linear-gradient(135deg, hwb(251 22% 38%), #9086d5);
+    color: #fff;
+
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+
+    border-radius: 50px;
+
+    box-shadow: 0 10px 25px rgba(93, 75, 203, .25);
+
+    transition: .35s ease;
+    box-shadow: 2px 2px 2px 1px  hwb(250 18% 57%);
+}
+
+.start-btn i {
+    width: 36px;
+    height: 36px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(255, 255, 255, .15);
+    border-radius: 50%;
+
+    font-size: 14px;
+
+    transition: .35s ease;
+}
+
+.start-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 35px rgba(93, 75, 203, .35);
+}
+
+.start-btn:hover i {
+    transform: translateX(4px);
+    background: rgba(255, 255, 255, .25);
+}
+
+/* ================= FEATURE BAR ================= */
+
+.feature-container {
+    width: 500px;
+    height: 120px;
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+    margin-top: 40px;
+    margin-left: 70px;
+
+    background: linear-gradient(135deg, #8B5CF6, #6D5EF9);
+    border-radius: 25px;
+
+    box-shadow: 0 18px 35px rgba(109, 94, 249, 0.3);
+}
+
+/* Individual Cards */
+
+.feature-card {
+    width: 140px;
+    text-align: center;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Icons */
+
+.feature-card i {
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: auto;
+    margin-top: 10px;
+    margin-bottom: 12px;
+
+    background: rgba(255, 255, 255, 0.18);
+
+    border-radius: 12px;
+
+    font-size: 20px;
+
+    color: white;
+
+}
+
+/* Text */
+
+.feature-card p {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+}
+
+/* ================= WATER TRACKER ================= */
+
+
+
+
+
+body {
+
+    height: 100vh;
+
+    background: #eef7ff;
+
+    overflow: hidden;
+
+    font-family: Arial, sans-serif;
+
+}
+
+
+
+
+
+/* MAIN POSITION */
+
+.hydration-widget {
+
+    position: absolute;
+
+    right: 180px;
+
+    bottom: 40px;
+
+    width: 330px;
+
+    height: 300px;
+
+}
+
+
+
+
+
+/* COUNTER */
+
+.counter {
+
+    position: absolute;
+
+    top: -60px;
+
+    right: 0;
+
+    text-align: center;
+
+}
+
+
+
+.counter h2 {
+
+    font-size: 20px;
+
+    color: #0077ff;
+
+}
+
+
+
+.progress {
+
+    height: 12px;
+
+    width: 170px;
+
+    background: #dceeff;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    margin-top: 8px;
+
+}
+
+
+
+#progressBar {
+
+    height: 100%;
+
+    width: 0%;
+
+    background: #008cff;
+
+    transition: .5s;
+
+}
+
+
+
+
+
+/* ===================
+      BOTTLE
+=================== */
+
+
+.bottle-area {
+
+    position: absolute;
+
+    left: 40px;
+
+    bottom: 20px;
+
+}
+
+
+
+.bottle {
+
+    width: 70px;
+
+    height: 140px;
+
+    position: relative;
+
+    cursor: pointer;
+
+    transform-origin: bottom center;
+
+    transition: 1s ease;
+
+}
+
+
+
+/* lift first */
+
+.bottle.rise {
+
+    transform: translateY(-80px);
+
+}
+
+
+
+/* then move and tilt */
+
+.bottle.pour {
+
+    transform:
+
+        translate(90px, -80px) rotate(65deg);
+
+}
+
+.bottle.return {
+
+    transform: translate(0, 0) rotate(0deg);
+
+}
+
+
+
+
+/* HAND */
+
+.hand {
+
+    position: absolute;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    font-size: 28px;
+
+    animation: tap 1s infinite;
+
+    z-index: 20;
+
+}
+
+
+
+.hand span {
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    color: #0077ff;
+
+}
+
+
+
+
+
+.bottle-hand {
+
+    left: 15px;
+
+    top: 45px;
+
+}
+
+
+
+
+
+.glass-hand {
+
+    display: none;
+
+    right: 5px;
+
+    top: 10px;
+
+}
+
+
+
+
+
+
+@keyframes tap {
+
+
+    50% {
+
+        transform: translateY(10px);
+
+    }
+
+
+}
+
+
+
+
+
+
+
+/* CAP */
+
+
+.cap {
+
+    position: absolute;
+
+    width: 35px;
+
+    height: 18px;
+
+    background: #075ca8;
+
+    top: -14px;
+
+    left: 18px;
+
+    border-radius: 5px;
+
+    z-index: 3;
+
+    transition: .5s;
+
+}
+
+
+
+.cap.pop {
+
+    transform:
+
+        translateY(-50px) rotate(45deg);
+
+}
+
+
+
+
+
+
+
+/* BOTTLE BODY */
+
+
+.bottle-body {
+
+    position: absolute;
+
+    bottom: 0;
+
+    width: 70px;
+
+    height: 130px;
+
+    border: 3px solid #8dd2ff;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    background: white;
+
+}
+
+
+
+
+
+.water {
+
+    position: absolute;
+
+    bottom: 0;
+
+    width: 100%;
+
+    height: 90%;
+
+    background: linear-gradient(#3bc8ff, #0077ff);
+
+    transition: 2s;
+
+}
+
+
+
+
+
+
+/* POUR WATER */
+
+.pour-water {
+
+    position: absolute;
+
+    right: -7px;
+
+    bottom: 30px;
+
+    width: 5px;
+
+    height: 0;
+
+    background: #008cff;
+
+    border-radius: 20px;
+
+    transition: 1.5s;
+
+}
+
+.bottle.pouring-water .pour-water {
+
+    height: 100px;
+
+}
+
+
+
+.bottle.pour .pour-water {
+
+    height: 100px;
+
+}
+
+
+
+
+
+
+
+/* GLASS */
+
+
+.glass {
+
+    position: absolute;
+
+    right: 25px;
+
+    bottom: 20px;
+
+    width: 50px;
+
+    height: 75px;
+
+    border: 3px solid #8dd2ff;
+
+    border-top: none;
+
+    border-radius: 0 0 15px 15px;
+
+    cursor: pointer;
+
+    overflow: visible;
+
+}
+
+
+
+.glass-water {
+
+    position: absolute;
+
+    bottom: 0;
+
+    width: 100%;
+
+    height: 0;
+
+    background: #008cff;
+
+    transition: 2s;
+
+}
+
+
+
+.glass.full .glass-water {
+
+    height: 75%;
+
+}
+/* ============================================
+   WELLORA PREMIUM NAVBAR
+   ============================================ */
+
+.wellora-navbar {
+
+    width: calc(100% - 40px);
+
+    min-height: 88px;
+
+    margin: 20px auto;
+
+    padding: 0 16px 0 28px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    /* NEW COLOR */
+    background:
+        linear-gradient(
+            135deg,
+            #173f32,
+            #245642 55%,
+            #315f48
+        );
+
+    border-radius: 26px;
+
+    position: relative;
+
+    z-index: 1000;
+
+    overflow: hidden;
+
+    border: 1px solid rgba(255,255,255,0.13);
+
+    box-shadow:
+        0 18px 45px rgba(24, 67, 50, 0.25),
+        inset 0 1px 0 rgba(255,255,255,0.12);
+
+    animation: navbarAppear 0.8s cubic-bezier(.2,.8,.2,1);
+
+}
+
+
+/* ============================================
+   MOVING LIGHT EFFECT
+   ============================================ */
+
+.wellora-navbar::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 300px;
+    height: 300px;
+
+    top: -180px;
+    left: -100px;
+
+    background: rgba(150, 220, 145, 0.15);
+
+    filter: blur(50px);
+
+    border-radius: 50%;
+
+    animation: navbarGlow 6s ease-in-out infinite;
+
+}
+
+
+/* Animated border */
+
+.wellora-navbar::after {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    border-radius: 26px;
+
+    padding: 1px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(150, 210, 140, 0.5),
+            rgba(242, 210, 137, 0.5),
+            rgba(150, 210, 140, 0.5),
+            transparent
+        );
+
+    background-size: 300% 100%;
+
+    animation: borderMove 7s linear infinite;
+
+    pointer-events: none;
+
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+
+    -webkit-mask-composite: xor;
+
+    mask-composite: exclude;
+}
+
+
+/* ============================================
+   LOGO
+   ============================================ */
+
+.wellora-brand {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    text-decoration: none;
+
+    position: relative;
+
+    z-index: 3;
+
+}
+
+
+.wellora-logo {
+
+    width: 52px;
+
+    height: 52px;
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    transition: 0.5s ease;
+
+}
+
+
+.wellora-brand:hover .wellora-logo {
+
+    transform:
+        scale(1.08)
+        rotate(-5deg);
+
+}
+
+
+/* Logo center */
+
+.logo-core {
+
+    width: 35px;
+
+    height: 35px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background:
+        linear-gradient(
+            145deg,
+            #9ed77d,
+            #55a75e
+        );
+
+    color: white;
+
+    font-size: 18px;
+
+    font-weight: 800;
+
+    box-shadow:
+        0 5px 18px rgba(102, 181, 105, 0.35);
+
+    position: relative;
+
+    z-index: 3;
+
+}
+
+
+/* Leaves */
+
+.logo-leaf {
+
+    position: absolute;
+
+    width: 19px;
+
+    height: 27px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #b5df91,
+            #63ad63
+        );
+
+    border-radius: 100% 0 100% 0;
+
+    z-index: 4;
+
+}
+
+
+.leaf-1 {
+
+    top: 0;
+
+    right: 3px;
+
+    transform: rotate(38deg);
+
+}
+
+
+.leaf-2 {
+
+    bottom: 1px;
+
+    left: 0;
+
+    transform: rotate(-42deg);
+
+}
+
+
+/* Orbit */
+
+.logo-orbit {
+
+    position: absolute;
+
+    width: 48px;
+
+    height: 28px;
+
+    border: 1.5px solid rgba(168, 216, 145, 0.6);
+
+    border-radius: 50%;
+
+    transform: rotate(-35deg);
+
+    animation: logoOrbit 7s linear infinite;
+
+}
+
+
+/* ============================================
+   BRAND TEXT
+   ============================================ */
+
+.brand-text {
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+
+.brand-name {
+
+    font-size: 30px;
+
+    font-weight: 800;
+
+    letter-spacing: -0.8px;
+
+    color: #ffffff;
+
+}
+
+
+.brand-tagline {
+
+    margin-top: 4px;
+
+    font-size: 8px;
+
+    letter-spacing: 3.5px;
+
+    color: #b7d1bb;
+
+    font-weight: 700;
+
+}
+
+
+/* ============================================
+   NAVIGATION CONTAINER
+   ============================================ */
+
+.wellora-nav {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 5px;
+
+    padding: 6px;
+
+    background: rgba(255,255,255,0.09);
+
+    border: 1px solid rgba(255,255,255,0.11);
+
+    border-radius: 20px;
+
+    backdrop-filter: blur(15px);
+
+    position: relative;
+
+    z-index: 3;
+
+}
+
+
+/* ============================================
+   NAV ITEMS
+   ============================================ */
+
+.nav-item {
+
+    position: relative;
+
+    min-height: 48px;
+
+    padding: 0 20px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-decoration: none;
+
+    color: #dce9df;
+
+    font-size: 17px;
+
+    font-weight: 600;
+
+    letter-spacing: 0.1px;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease;
+
+}
+
+
+/* ============================================
+   NAV HOVER
+   ============================================ */
+
+.nav-item:hover {
+
+    color: #ffffff;
+
+    background: rgba(255,255,255,0.11);
+
+    transform:
+        translateY(-4px)
+        scale(1.03);
+
+    box-shadow:
+        0 8px 20px rgba(0,0,0,0.12);
+
+}
+
+
+/* ============================================
+   SHINE EFFECT
+   ============================================ */
+
+.nav-item::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+
+    left: -120%;
+
+    width: 70%;
+
+    height: 100%;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(255,255,255,0.20),
+            transparent
+        );
+
+    transform: skewX(-20deg);
+
+    transition: 0.6s ease;
+
+}
+
+
+.nav-item:hover::before {
+
+    left: 150%;
+
+}
+
+
+/* ============================================
+   ACTIVE HOME
+   ============================================ */
+
+.nav-item.active {
+
+    color: #244b32;
+
+    background:
+        linear-gradient(
+            135deg,
+            #d9eebd,
+            #a9d98b
+        );
+
+    box-shadow:
+        0 7px 20px rgba(147, 204, 120, 0.25);
+
+}
+
+
+/* Active hover */
+
+.nav-item.active:hover {
+
+    transform:
+        translateY(-4px)
+        scale(1.04);
+
+    box-shadow:
+        0 10px 25px rgba(147, 204, 120, 0.38);
+
+}
+
+
+/* ============================================
+   ACTIVE UNDERLINE
+   ============================================ */
+
+.nav-item.active::after {
+
+    content: "";
+
+    position: absolute;
+
+    bottom: 5px;
+
+    left: 50%;
+
+    width: 18px;
+
+    height: 3px;
+
+    border-radius: 5px;
+
+    background: #4c8b50;
+
+    transform: translateX(-50%);
+
+    animation: activeLine 1.8s ease-in-out infinite;
+
+}
+
+
+/* ============================================
+   MY WELLNESS
+   ============================================ */
+
+.my-wellness {
+
+    min-height: 50px;
+
+    padding: 0 10px 0 17px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    text-decoration: none;
+
+    color: #244a32;
+
+    background:
+        linear-gradient(
+            135deg,
+            #f7eacb,
+            #ead9ae
+        );
+
+    border: 1px solid rgba(255,255,255,0.4);
+
+    border-radius: 17px;
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    position: relative;
+
+    z-index: 3;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background 0.3s ease;
+
+}
+
+
+.my-wellness:hover {
+
+    transform:
+        translateY(-4px)
+        scale(1.03);
+
+    box-shadow:
+        0 10px 25px rgba(220, 193, 120, 0.28);
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff1cd,
+            #e9d5a1
+        );
+
+}
+
+
+/* Wellness dot */
+
+.wellness-dot {
+
+    width: 9px;
+
+    height: 9px;
+
+    border-radius: 50%;
+
+    background: #62a85e;
+
+    box-shadow:
+        0 0 0 5px rgba(98,168,94,0.15);
+
+    animation: pulseWellness 2s infinite;
+
+}
+
+
+/* Arrow */
+
+.wellness-arrow {
+
+    width: 31px;
+
+    height: 31px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 10px;
+
+    background: rgba(255,255,255,0.7);
+
+    color: #4b8b51;
+
+    font-size: 17px;
+
+    transition:
+        transform 0.4s ease;
+
+}
+
+
+.my-wellness:hover .wellness-arrow {
+
+    transform:
+        rotate(45deg)
+        scale(1.1);
+
+}
+
+
+/* ============================================
+   ANIMATIONS
+   ============================================ */
+
+@keyframes navbarAppear {
+
+    0% {
+
+        opacity: 0;
+
+        transform:
+            translateY(-35px)
+            scale(0.96);
+
+    }
+
+    100% {
+
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(1);
+
+    }
+
+}
+
+
+@keyframes navbarGlow {
+
+    0% {
+
+        transform:
+            translate(0,0)
+            scale(1);
+
+    }
+
+    50% {
+
+        transform:
+            translate(450px,20px)
+            scale(1.4);
+
+    }
+
+    100% {
+
+        transform:
+            translate(0,0)
+            scale(1);
+
+    }
+
+}
+
+
+@keyframes borderMove {
+
+    0% {
+
+        background-position: 0% 50%;
+
+    }
+
+    100% {
+
+        background-position: 300% 50%;
+
+    }
+
+}
+
+
+@keyframes logoOrbit {
+
+    0% {
+
+        transform:
+            rotate(-35deg);
+
+    }
+
+    50% {
+
+        transform:
+            rotate(145deg);
+
+    }
+
+    100% {
+
+        transform:
+            rotate(325deg);
+
+    }
+
+}
+
+
+@keyframes activeLine {
+
+    0%,
+    100% {
+
+        width: 12px;
+
+        opacity: 0.6;
+
+    }
+
+    50% {
+
+        width: 27px;
+
+        opacity: 1;
+
+    }
+
+}
+
+
+@keyframes pulseWellness {
+
+    0% {
+
+        box-shadow:
+            0 0 0 0 rgba(98,168,94,0.35);
+
+    }
+
+    70% {
+
+        box-shadow:
+            0 0 0 8px rgba(98,168,94,0);
+
+    }
+
+    100% {
+
+        box-shadow:
+            0 0 0 0 rgba(98,168,94,0);
+
+    }
+
+}
+
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+@media (max-width: 1100px) {
+
+    .nav-item {
+
+        padding: 0 13px;
+
+        font-size: 15px;
+
+    }
+
+    .brand-name {
+
+        font-size: 27px;
+
+    }
+
+}
+
+
+@media (max-width: 900px) {
+
+    .wellora-navbar {
+
+        width: calc(100% - 25px);
+
+        padding: 10px 15px;
+
+        flex-wrap: wrap;
+
+        gap: 10px;
+
+    }
+
+    .wellora-nav {
+
+        order: 3;
+
+        width: 100%;
+
+        justify-content: center;
+
+        overflow-x: auto;
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .brand-tagline {
+
+        display: none;
+
+    }
+
+    .brand-name {
+
+        font-size: 24px;
+
+    }
+
+    .nav-item {
+
+        font-size: 14px;
+
+        padding: 0 12px;
+
+    }
+
+    .my-wellness {
+
+        font-size: 13px;
+
+    }
+
+}

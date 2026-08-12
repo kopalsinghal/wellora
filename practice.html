@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Hydration Tracker</title>
+
+<style>
+    *{
+
+margin:0;
+padding:0;
+box-sizing:border-box;
+
+}
+
+
+
+body{
+
+height:100vh;
+
+background:#eef7ff;
+
+overflow:hidden;
+
+font-family:Arial,sans-serif;
+
+}
+
+
+
+
+
+/* MAIN POSITION */
+
+.hydration-widget{
+
+position:absolute;
+
+right:40px;
+
+bottom:40px;
+
+width:330px;
+
+height:300px;
+
+}
+
+
+
+
+
+/* COUNTER */
+
+.counter{
+
+position:absolute;
+
+top:-60px;
+
+right:0;
+
+text-align:center;
+
+}
+
+
+
+.counter h2{
+
+font-size:20px;
+
+color:#0077ff;
+
+}
+
+
+
+.progress{
+
+height:12px;
+
+width:170px;
+
+background:#dceeff;
+
+border-radius:20px;
+
+overflow:hidden;
+
+margin-top:8px;
+
+}
+
+
+
+#progressBar{
+
+height:100%;
+
+width:0%;
+
+background:#008cff;
+
+transition:.5s;
+
+}
+
+
+
+
+
+/* ===================
+      BOTTLE
+=================== */
+
+
+.bottle-area{
+
+position:absolute;
+
+left:40px;
+
+bottom:20px;
+
+}
+
+
+
+.bottle{
+
+width:70px;
+
+height:140px;
+
+position:relative;
+
+cursor:pointer;
+
+transform-origin:bottom center;
+
+transition:1s ease;
+
+}
+
+
+
+/* lift first */
+
+.bottle.rise{
+
+transform:translateY(-80px);
+
+}
+
+
+
+/* then move and tilt */
+
+.bottle.pour{
+
+transform:
+
+translate(90px,-80px)
+
+rotate(65deg);
+
+}
+
+
+
+
+
+
+/* HAND */
+
+.hand{
+
+position:absolute;
+
+display:flex;
+
+flex-direction:column;
+
+align-items:center;
+
+font-size:28px;
+
+animation:tap 1s infinite;
+
+z-index:20;
+
+}
+
+
+
+.hand span{
+
+font-size:13px;
+
+font-weight:bold;
+
+color:#0077ff;
+
+}
+
+
+
+
+
+.bottle-hand{
+
+left:15px;
+
+top:45px;
+
+}
+
+
+
+
+
+.glass-hand{
+
+display:none;
+
+right:-5px;
+
+top:-65px;
+
+}
+
+
+
+
+
+
+@keyframes tap{
+
+
+50%{
+
+transform:translateY(10px);
+
+}
+
+
+}
+
+
+
+
+
+
+
+/* CAP */
+
+
+.cap{
+
+position:absolute;
+
+width:35px;
+
+height:18px;
+
+background:#075ca8;
+
+top:-14px;
+
+left:18px;
+
+border-radius:5px;
+
+z-index:3;
+
+transition:.5s;
+
+}
+
+
+
+.cap.pop{
+
+transform:
+
+translateY(-50px)
+
+rotate(45deg);
+
+}
+
+
+
+
+
+
+
+/* BOTTLE BODY */
+
+
+.bottle-body{
+
+position:absolute;
+
+bottom:0;
+
+width:70px;
+
+height:130px;
+
+border:3px solid #8dd2ff;
+
+border-radius:18px;
+
+overflow:hidden;
+
+background:white;
+
+}
+
+
+
+
+
+.water{
+
+position:absolute;
+
+bottom:0;
+
+width:100%;
+
+height:90%;
+
+background:linear-gradient(#3bc8ff,#0077ff);
+
+transition:2s;
+
+}
+
+
+
+
+
+
+/* POUR WATER */
+
+.pour-water{
+
+position:absolute;
+
+right:-7px;
+
+bottom:30px;
+
+width:5px;
+
+height:0;
+
+background:#008cff;
+
+border-radius:20px;
+
+transition:1.5s;
+
+}
+
+
+
+.bottle.pour .pour-water{
+
+height:100px;
+
+}
+
+
+
+
+
+
+
+/* GLASS */
+
+
+.glass{
+
+position:absolute;
+
+right:25px;
+
+bottom:20px;
+
+width:50px;
+
+height:75px;
+
+border:3px solid #8dd2ff;
+
+border-top:none;
+
+border-radius:0 0 15px 15px;
+
+cursor:pointer;
+
+overflow:visible;
+
+}
+
+
+
+.glass-water{
+
+position:absolute;
+
+bottom:0;
+
+width:100%;
+
+height:0;
+
+background:#008cff;
+
+transition:2s;
+
+}
+
+
+
+.glass.full .glass-water{
+
+height:75%;
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="hydration-widget">
+
+
+    <div class="counter">
+
+        <h2 id="count">0 / 8 Glasses</h2>
+
+        <div class="progress">
+
+            <div id="progressBar"></div>
+
+        </div>
+
+    </div>
+
+
+
+
+    <!-- BOTTLE -->
+
+    <div class="bottle-area">
+
+
+        <div class="bottle" id="bottle">
+
+
+            <!-- CLICK HAND ON BOTTLE -->
+
+            <div class="hand bottle-hand">
+
+                👆
+                <span>Click</span>
+
+            </div>
+
+
+
+            <div class="cap" id="cap"></div>
+
+
+
+            <div class="bottle-body">
+
+
+                <div class="water" id="water"></div>
+
+
+                <!-- WATER COMES FROM MOUTH -->
+
+                <div class="pour-water"></div>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+
+
+
+    <!-- GLASS -->
+
+
+    <div class="glass" id="glass">
+
+
+        <div class="glass-water"></div>
+
+
+
+        <div class="hand glass-hand">
+
+            👆
+            <span>Drink</span>
+
+        </div>
+
+
+    </div>
+
+
+
+</div>
+
+
+
+<script>const bottle=document.getElementById("bottle");
+
+const cap=document.getElementById("cap");
+
+const water=document.getElementById("water");
+
+const glass=document.getElementById("glass");
+
+
+const bottleHand=document.querySelector(".bottle-hand");
+
+const glassHand=document.querySelector(".glass-hand");
+
+
+const count=document.getElementById("count");
+
+const progress=document.getElementById("progressBar");
+
+
+let pouring=false;
+
+let glasses=0;
+
+
+
+// BOTTLE CLICK
+
+
+bottle.onclick=function(){
+
+
+if(pouring) return;
+
+
+pouring=true;
+
+
+
+// remove click hint
+
+bottleHand.style.display="none";
+
+
+
+// 1. POP CAP
+
+cap.classList.add("pop");
+
+
+
+
+// 2. RISE
+
+setTimeout(()=>{
+
+bottle.classList.add("rise");
+
+
+},800);
+
+
+
+
+
+
+// 3. MOVE + TILT
+
+setTimeout(()=>{
+
+bottle.classList.add("pour");
+
+
+},1800);
+
+
+
+
+
+
+// WATER POUR
+
+setTimeout(()=>{
+
+
+water.style.height="15%";
+
+
+
+setTimeout(()=>{
+
+
+glass.classList.add("full");
+
+glassHand.style.display="flex";
+
+
+},1500);
+
+
+
+},2800);
+
+
+
+};
+
+
+
+
+
+
+
+
+// GLASS CLICK
+
+
+glass.onclick=function(){
+
+
+if(!pouring) return;
+
+
+
+glassHand.style.display="none";
+
+
+
+glasses++;
+
+
+if(glasses>8)
+
+glasses=8;
+
+
+
+count.innerHTML=
+`${glasses} / 8 Glasses`;
+
+
+
+progress.style.width=
+`${glasses*12.5}%`;
+
+
+
+glass.classList.remove("full");
+
+
+
+
+
+// RESET
+
+setTimeout(()=>{
+
+
+cap.classList.remove("pop");
+
+
+bottle.classList.remove("rise");
+
+
+bottle.classList.remove("pour");
+
+
+water.style.height="90%";
+
+
+bottleHand.style.display="flex";
+
+
+pouring=false;
+
+
+
+},800);
+
+
+
+if(glasses===8){
+
+count.innerHTML="🎉 Goal Completed";
+
+}
+
+
+
+};</script>
+
+
+</body>
+
+</html>

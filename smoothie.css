@@ -1,0 +1,746 @@
+
+/* =========================================================
+   SMOOTHIE RECIPE PAGE
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fff9f7;
+    color: #3d3028;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* =========================================================
+   MAIN PAGE
+========================================================= */
+
+.recipe-page {
+    width: 90%;
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 55px 0 100px;
+}
+
+
+/* =========================================================
+   BACK BUTTON
+========================================================= */
+
+.back-button {
+    display: inline-flex;
+
+    align-items: center;
+    gap: 10px;
+
+    color: #9b5b72;
+
+    text-decoration: none;
+
+    font-size: 19px;
+    font-weight: 700;
+
+    margin-bottom: 45px;
+
+    transition: 0.3s ease;
+}
+
+.back-button:hover {
+    color: #c56f8d;
+
+    transform: translateX(-6px);
+}
+
+
+/* =========================================================
+   HERO SECTION
+========================================================= */
+
+.recipe-hero {
+    display: grid;
+
+    grid-template-columns: 1.1fr 0.9fr;
+
+    gap: 65px;
+
+    align-items: center;
+
+    margin-bottom: 105px;
+}
+
+
+/* =========================================================
+   HERO IMAGE
+========================================================= */
+
+.recipe-image {
+    width: 100%;
+    height: 530px;
+
+    overflow: hidden;
+
+    border-radius: 36px;
+
+    background: #f1dce5;
+
+    box-shadow:
+        0 25px 60px rgba(120, 70, 90, 0.14);
+}
+
+.recipe-image img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+
+    transition: transform 0.7s ease;
+}
+
+.recipe-image:hover img {
+    transform: scale(1.05);
+}
+
+
+/* =========================================================
+   RECIPE INTRO
+========================================================= */
+
+.recipe-intro {
+    padding-right: 10px;
+}
+
+
+/* =========================================================
+   RECIPE LABEL
+========================================================= */
+
+.recipe-label {
+    display: inline-block;
+
+    color: #9b5b72;
+
+    font-size: 20px;
+
+    font-weight: 800;
+
+    letter-spacing: 2.5px;
+
+    margin-bottom: 22px;
+}
+
+
+/* =========================================================
+   MAIN TITLE
+========================================================= */
+
+.recipe-intro h1 {
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: clamp(58px, 6.5vw, 84px);
+
+    line-height: 1;
+
+    font-weight: 500;
+
+    letter-spacing: -2.5px;
+
+    color: #392c24;
+
+    margin-bottom: 28px;
+}
+
+
+/* =========================================================
+   INTRO TEXT
+========================================================= */
+
+.intro-text {
+    color: #70645c;
+
+    font-size: 23px;
+
+    line-height: 1.75;
+
+    max-width: 570px;
+
+    margin-bottom: 40px;
+}
+
+
+/* =========================================================
+   RECIPE INFO
+========================================================= */
+
+.recipe-info {
+    display: flex;
+
+    gap: 14px;
+}
+
+.info-box {
+    min-width: 115px;
+
+    padding: 18px 16px;
+
+    background: #ffffff;
+
+    border: 1px solid #ead9e1;
+
+    border-radius: 18px;
+
+    text-align: center;
+
+    transition: 0.3s ease;
+}
+
+.info-box:hover {
+    transform: translateY(-5px);
+
+    border-color: #d4a8b8;
+
+    box-shadow:
+        0 12px 28px rgba(120, 70, 90, 0.09);
+}
+
+.info-box span {
+    display: block;
+
+    color: #9a7d89;
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+
+    margin-bottom: 8px;
+}
+
+.info-box strong {
+    color: #4b382c;
+
+    font-size: 18px;
+}
+
+
+/* =========================================================
+   RECIPE CONTENT
+========================================================= */
+
+.recipe-content {
+    display: grid;
+
+    grid-template-columns: 0.75fr 1.25fr;
+
+    gap: 80px;
+
+    padding-top: 10px;
+}
+
+
+/* =========================================================
+   SECTION LABEL
+========================================================= */
+
+.section-label {
+    color: #9b5b72;
+
+    font-size: 15px;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+}
+
+
+/* =========================================================
+   SECTION HEADINGS
+========================================================= */
+
+.recipe-content h2 {
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 48px;
+
+    font-weight: 500;
+
+    color: #392c24;
+
+    margin-top: 12px;
+
+    margin-bottom: 32px;
+}
+
+
+/* =========================================================
+   INGREDIENTS CARD
+========================================================= */
+
+.ingredients-section {
+    background: #ffffff;
+
+    border: 1px solid #eadde3;
+
+    border-radius: 30px;
+
+    padding: 38px 34px;
+
+    height: fit-content;
+
+    box-shadow:
+        0 12px 40px rgba(100, 60, 80, 0.05);
+}
+
+
+/* =========================================================
+   INGREDIENT LIST
+========================================================= */
+
+.ingredients-list {
+    list-style: none;
+}
+
+.ingredients-list li {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 25px;
+
+    padding: 18px 0;
+
+    border-bottom: 1px solid #eee7e9;
+
+    color: #5e534c;
+
+    font-size: 19px;
+}
+
+.ingredients-list li:last-child {
+    border-bottom: none;
+}
+
+.ingredients-list strong {
+    color: #9b5b72;
+
+    font-size: 17px;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   INSTRUCTIONS
+========================================================= */
+
+.instructions-section {
+    padding-top: 5px;
+}
+
+
+/* =========================================================
+   STEPS
+========================================================= */
+
+.steps {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 42px;
+}
+
+.step {
+    display: grid;
+
+    grid-template-columns: 62px 1fr;
+
+    gap: 22px;
+
+    align-items: start;
+}
+
+
+/* =========================================================
+   STEP NUMBER
+========================================================= */
+
+.step-number {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 58px;
+    height: 58px;
+
+    border-radius: 50%;
+
+    background: #f2dfe7;
+
+    color: #96566e;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+    transition: 0.3s ease;
+}
+
+.step:hover .step-number {
+    background: #9b5b72;
+
+    color: #ffffff;
+
+    transform: rotate(5deg);
+}
+
+
+/* =========================================================
+   STEP HEADING
+========================================================= */
+
+.step h3 {
+    font-family: Georgia, "Times New Roman", serif;
+
+    color: #45352c;
+
+    font-size: 29px;
+
+    font-weight: 500;
+
+    margin-bottom: 10px;
+}
+
+
+/* =========================================================
+   STEP TEXT
+========================================================= */
+
+.step p {
+    color: #70645c;
+
+    font-size: 19px;
+
+    line-height: 1.85;
+
+    max-width: 700px;
+}
+
+
+/* =========================================================
+   RECIPE TIP
+========================================================= */
+
+.recipe-note {
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+
+    margin-top: 70px;
+
+    padding: 16px 28px;
+
+    background-color: #f8e9ef;
+
+    border: 1px solid #ead3dc;
+
+    border-radius: 18px;
+
+    min-height: 0;
+}
+
+.recipe-note span {
+    color: #9b5b72;
+
+    font-size: 25px;
+
+    flex-shrink: 0;
+}
+
+.recipe-note p {
+    color: #65584f;
+
+    font-size: 18px;
+
+    line-height: 1.45;
+
+    margin: 0;
+}
+
+
+/* =========================================================
+   BOTTOM BUTTON
+========================================================= */
+
+.bottom-button {
+    text-align: center;
+
+    margin-top: 60px;
+}
+
+.bottom-button a {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 11px;
+
+    padding: 17px 28px;
+
+    border: 1px solid #d0a9b7;
+
+    border-radius: 50px;
+
+    color: #92566d;
+
+    background: transparent;
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition: 0.35s ease;
+}
+
+.bottom-button a:hover {
+    background: #9b5b72;
+
+    color: #ffffff;
+
+    border-color: #9b5b72;
+
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 14px 30px rgba(120, 70, 90, 0.16);
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .recipe-hero {
+        grid-template-columns: 1fr;
+
+        gap: 45px;
+    }
+
+    .recipe-image {
+        height: 450px;
+    }
+
+    .recipe-intro {
+        padding-right: 0;
+    }
+
+    .recipe-content {
+        grid-template-columns: 1fr;
+
+        gap: 60px;
+    }
+
+    .ingredients-section {
+        max-width: 700px;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .recipe-page {
+        width: 92%;
+
+        padding: 35px 0 70px;
+    }
+
+    .back-button {
+        font-size: 17px;
+
+        margin-bottom: 32px;
+    }
+
+    .recipe-hero {
+        gap: 35px;
+
+        margin-bottom: 70px;
+    }
+
+    .recipe-image {
+        height: 330px;
+
+        border-radius: 27px;
+    }
+
+    .recipe-label {
+        font-size: 15px;
+
+        letter-spacing: 1.8px;
+    }
+
+    .recipe-intro h1 {
+        font-size: 52px;
+
+        letter-spacing: -1.5px;
+    }
+
+    .intro-text {
+        font-size: 19px;
+
+        line-height: 1.75;
+    }
+
+    .recipe-info {
+        gap: 9px;
+    }
+
+    .info-box {
+        min-width: 95px;
+
+        padding: 15px 10px;
+    }
+
+    .info-box strong {
+        font-size: 16px;
+    }
+
+    .recipe-content {
+        gap: 50px;
+    }
+
+    .recipe-content h2 {
+        font-size: 39px;
+    }
+
+    .ingredients-section {
+        padding: 28px 23px;
+
+        border-radius: 24px;
+    }
+
+    .ingredients-list li {
+        font-size: 17px;
+
+        padding: 16px 0;
+    }
+
+    .ingredients-list strong {
+        font-size: 15px;
+    }
+
+    .step {
+        grid-template-columns: 48px 1fr;
+
+        gap: 16px;
+    }
+
+    .step-number {
+        width: 46px;
+        height: 46px;
+
+        font-size: 15px;
+    }
+
+    .step h3 {
+        font-size: 24px;
+    }
+
+    .step p {
+        font-size: 17px;
+
+        line-height: 1.75;
+    }
+
+    .recipe-note {
+        margin-top: 55px;
+
+        padding: 14px 18px;
+
+        gap: 12px;
+
+        background-color: #f8e9ef;
+
+        border-radius: 16px;
+    }
+
+    .recipe-note span {
+        font-size: 22px;
+    }
+
+    .recipe-note p {
+        font-size: 16px;
+
+        line-height: 1.5;
+    }
+
+    .bottom-button a {
+        font-size: 16px;
+
+        padding: 15px 22px;
+    }
+}
+
+
+/* =========================================================
+   SMALL PHONES
+========================================================= */
+
+@media (max-width: 400px) {
+
+    .recipe-intro h1 {
+        font-size: 46px;
+    }
+
+    .recipe-image {
+        height: 285px;
+    }
+
+    .recipe-info {
+        flex-wrap: wrap;
+    }
+
+    .recipe-content h2 {
+        font-size: 34px;
+    }
+
+    .ingredients-list li {
+        font-size: 16px;
+    }
+
+    .step h3 {
+        font-size: 22px;
+    }
+
+    .step p {
+        font-size: 16px;
+    }
+}

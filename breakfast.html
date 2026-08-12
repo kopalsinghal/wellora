@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Breakfast Recipes</title>
+
+    <link rel="stylesheet" href="breakfast.css">
+</head>
+
+<body>
+    <div class="meal-switcher">
+
+    <button class="meal-switch-btn" onclick="toggleMeals()">
+        🍽 Change Meal
+    </button>
+
+    <div class="meal-menu" id="mealMenu">
+
+        <a href="index.html">
+            🏠 Home
+        </a>
+
+        <a href="breakfast.html" class="active">
+            ☀️ Breakfast
+        </a>
+
+        <a href="lunch.html">
+            🥗 Lunch
+        </a>
+
+        <a href="dinner.html">
+            🌙 Dinner
+        </a>
+
+        <a href="snack.html">
+            🍓 Snacks
+        </a>
+
+    </div>
+
+</div>
+
+    <main class="breakfast-page">
+
+        <!-- ==============================
+             PAGE HEADING
+        =============================== -->
+
+        <section class="breakfast-heading">
+
+            <span class="small-label">
+                MORNING MENU
+            </span>
+
+            <h1>
+                Breakfast Recipes
+            </h1>
+
+            <p>
+                Delicious and easy breakfast recipes to make
+                every morning a little more special.
+            </p>
+
+        </section>
+
+
+        <!-- ==============================
+             RECIPES
+        =============================== -->
+
+        <section class="recipe-section">
+
+            <div class="recipe-grid">
+
+
+                <!-- Recipe 1 -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="pancakes.jpg"
+                            alt="Fluffy berry pancakes"
+                        >
+
+                        <span class="recipe-time">
+                            15 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            SWEET
+                        </span>
+
+                        <h2>
+                            Fluffy Berry Pancakes
+                        </h2>
+
+                        <p>
+                            Golden, fluffy pancakes topped with
+                            fresh berries and maple syrup.
+                        </p>
+
+                        <a href="pancakes.html">
+                            View Recipe →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Recipe 2 -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="avocado-toast.jpg"
+                            alt="Avocado toast"
+                        >
+
+                        <span class="recipe-time">
+                            10 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            QUICK & EASY
+                        </span>
+
+                        <h2>
+                            Creamy Avocado Toast
+                        </h2>
+
+                        <p>
+                            Crispy toast topped with creamy avocado,
+                            herbs and fresh vegetables.
+                        </p>
+
+                        <a href="avocado-toast.html">
+                            View Recipe →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Recipe 3 -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="oatmeal.jpg"
+                            alt="Berry oatmeal bowl"
+                        >
+
+                        <span class="recipe-time">
+                            8 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            HEALTHY
+                        </span>
+
+                        <h2>
+                            Berry Oatmeal Bowl
+                        </h2>
+
+                        <p>
+                            Warm creamy oats topped with berries,
+                            nuts and a drizzle of honey.
+                        </p>
+
+                        <a href="berry-oatmeal.html">
+                            View Recipe →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Recipe 4 -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="poha.jpg"
+                            alt="Vegetable poha"
+                        >
+
+                        <span class="recipe-time">
+                            15 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            INDIAN
+                        </span>
+
+                        <h2>
+                            Fresh Vegetable Poha
+                        </h2>
+
+                        <p>
+                            Light and flavorful poha made with
+                            vegetables, peanuts and fresh herbs.
+                        </p>
+
+                        <a href="poha.html">
+                            View Recipe →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Recipe 5 -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="smoothie.jpg"
+                            alt="Berry smoothie"
+                        >
+
+                        <span class="recipe-time">
+                            5 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            DRINKS
+                        </span>
+
+                        <h2>
+                            Morning Berry Smoothie
+                        </h2>
+
+                        <p>
+                            A refreshing blend of berries,
+                            banana and creamy yogurt.
+                        </p>
+
+                        <a href="smoothie.html">
+                            View Recipe →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Recipe 6 -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="omelette.jpg"
+                            alt="Vegetable omelette"
+                        >
+
+                        <span class="recipe-time">
+                            12 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            HIGH PROTEIN
+                        </span>
+
+                        <h2>
+                            Garden Vegetable Omelette
+                        </h2>
+
+                        <p>
+                            A fluffy omelette filled with fresh
+                            vegetables and aromatic herbs.
+                        </p>
+
+                        <a href="omelette.html">
+                            View Recipe →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Recipe 7 -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="french-toast.jpg"
+                            alt="Cinnamon French toast"
+                        >
+
+                        <span class="recipe-time">
+                            18 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            SWEET
+                        </span>
+
+                        <h2>
+                            Cinnamon French Toast
+                        </h2>
+
+                        <p>
+                            Golden French toast with cinnamon,
+                            berries and maple syrup.
+                        </p>
+
+                        <a href="french-toast.html">
+                            View Recipe →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Recipe 8 -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="idli.jpg"
+                            alt="Soft idli with chutney"
+                        >
+
+                        <span class="recipe-time">
+                            20 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            INDIAN
+                        </span>
+
+                        <h2>
+                            Soft Idli & Chutney
+                        </h2>
+
+                        <p>
+                            Soft steamed idlis served with fresh
+                            coconut chutney and sambar.
+                        </p>
+
+                        <a href="idli.html">
+                            View Recipe →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Recipe 9 -->
+
+                <article class="recipe-card">
+
+                    <div class="recipe-card-image">
+
+                        <img
+                            src="yogurt-bowl.jpg"
+                            alt="Fruit yogurt bowl"
+                        >
+
+                        <span class="recipe-time">
+                            7 MIN
+                        </span>
+
+                    </div>
+
+                    <div class="recipe-card-content">
+
+                        <span class="recipe-category">
+                            HEALTHY
+                        </span>
+
+                        <h2>
+                            Fresh Fruit Yogurt Bowl
+                        </h2>
+
+                        <p>
+                            Creamy yogurt with seasonal fruits,
+                            crunchy nuts and honey.
+                        </p>
+
+                        <a href="yogurt-bowl.html">
+                            View Recipe →
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+    <div class="meal-switcher">
+
+    <button class="meal-switch-btn" onclick="toggleMeals()">
+        🍽 Change Meal
+    </button>
+
+    <div class="meal-menu" id="mealMenu">
+
+        <a href="breakfast.html" class="active">
+            ☀️ Breakfast
+        </a>
+
+        <a href="lunch.html">
+            🥗 Lunch
+        </a>
+
+        <a href="dinner.html">
+            🌙 Dinner
+        </a>
+
+        <a href="snack.html">
+            🍓 Snacks
+        </a>
+
+    </div>
+
+</div>
+<script>
+function toggleMeals() {
+    const menu = document.getElementById("mealMenu");
+
+    menu.classList.toggle("show");
+}
+
+</script>
+
+</body>
+
+</html>
