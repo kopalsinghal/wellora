@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Creamy Palak Paneer | Lunch Recipes</title>
+
+    <link rel="stylesheet" href="creamy-palak-paneer.css">
+</head>
+
+<body>
+
+    <main class="recipe-page">
+
+        <!-- CHANGE MEAL -->
+
+        <div class="meal-switcher">
+
+            <button class="meal-switch-btn" onclick="toggleMeals()">
+                🍽 Change Meal
+            </button>
+
+            <div class="meal-menu" id="mealMenu">
+
+                <a href="index.html">
+                    🏠 Home
+                </a>
+
+                <a href="breakfast.html">
+                    ☀️ Breakfast
+                </a>
+
+                <a href="lunch.html" class="active">
+                    🥗 Lunch
+                </a>
+
+                <a href="dinner.html">
+                    🌙 Dinner
+                </a>
+
+                <a href="snack.html">
+                    🍓 Snacks
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- BACK TO LUNCH -->
+
+        <a href="lunch.html" class="back-button">
+            ← Back to Lunch
+        </a>
+
+
+        <!-- HERO SECTION -->
+
+        <section class="recipe-hero">
+
+            <div class="recipe-image">
+
+                <img
+                    src="creamy-palak-paneer.jpg"
+                    alt="Creamy Palak Paneer"
+                >
+
+            </div>
+
+
+            <div class="recipe-intro">
+
+                <span class="recipe-label">
+                    CREAMY • NUTRITIOUS • COMFORTING
+                </span>
+
+                <h1>
+                    Creamy Palak Paneer
+                </h1>
+
+                <p class="intro-text">
+                    Soft paneer cubes simmered in a smooth, creamy
+                    spinach gravy with aromatic spices. A wholesome
+                    and flavorful classic that makes lunch feel
+                    extra special.
+                </p>
+
+
+                <!-- RECIPE INFO -->
+
+                <div class="recipe-info">
+
+                    <div class="info-box">
+                        <span>PREP</span>
+                        <strong>15 min</strong>
+                    </div>
+
+                    <div class="info-box">
+                        <span>COOK</span>
+                        <strong>25 min</strong>
+                    </div>
+
+                    <div class="info-box">
+                        <span>SERVES</span>
+                        <strong>2–3</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RECIPE CONTENT -->
+
+        <section class="recipe-content">
+
+
+            <!-- INGREDIENTS -->
+
+            <div class="ingredients-section">
+
+                <span class="section-label">
+                    WHAT YOU'LL NEED
+                </span>
+
+                <h2>
+                    Ingredients
+                </h2>
+
+                <ul class="ingredients-list">
+
+                    <li>
+                        <span>Paneer</span>
+                        <strong>200 g</strong>
+                    </li>
+
+                    <li>
+                        <span>Fresh spinach</span>
+                        <strong>250 g</strong>
+                    </li>
+
+                    <li>
+                        <span>Onion</span>
+                        <strong>1 medium</strong>
+                    </li>
+
+                    <li>
+                        <span>Tomato</span>
+                        <strong>1 medium</strong>
+                    </li>
+
+                    <li>
+                        <span>Ginger-garlic paste</span>
+                        <strong>1 tsp</strong>
+                    </li>
+
+                    <li>
+                        <span>Green chilli</span>
+                        <strong>1</strong>
+                    </li>
+
+                    <li>
+                        <span>Fresh cream</span>
+                        <strong>2 tbsp</strong>
+                    </li>
+
+                    <li>
+                        <span>Cumin seeds</span>
+                        <strong>½ tsp</strong>
+                    </li>
+
+                    <li>
+                        <span>Turmeric powder</span>
+                        <strong>¼ tsp</strong>
+                    </li>
+
+                    <li>
+                        <span>Red chilli powder</span>
+                        <strong>½ tsp</strong>
+                    </li>
+
+                    <li>
+                        <span>Garam masala</span>
+                        <strong>½ tsp</strong>
+                    </li>
+
+                    <li>
+                        <span>Oil or ghee</span>
+                        <strong>1 tbsp</strong>
+                    </li>
+
+                    <li>
+                        <span>Salt</span>
+                        <strong>To taste</strong>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- INSTRUCTIONS -->
+
+            <div class="instructions-section">
+
+                <span class="section-label">
+                    LET'S MAKE IT
+                </span>
+
+                <h2>
+                    How to Make It
+                </h2>
+
+
+                <div class="steps">
+
+
+                    <!-- STEP 1 -->
+
+                    <div class="step">
+
+                        <span class="step-number">
+                            01
+                        </span>
+
+                        <div>
+
+                            <h3>
+                                Blanch the spinach
+                            </h3>
+
+                            <p>
+                                Wash the spinach thoroughly and blanch
+                                it in hot water for a few minutes.
+                                Transfer it to cold water and then
+                                blend into a smooth green puree.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- STEP 2 -->
+
+                    <div class="step">
+
+                        <span class="step-number">
+                            02
+                        </span>
+
+                        <div>
+
+                            <h3>
+                                Prepare the paneer
+                            </h3>
+
+                            <p>
+                                Cut the paneer into bite-sized cubes.
+                                Lightly sauté the cubes in a little oil
+                                until they are lightly golden. Keep them
+                                aside.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- STEP 3 -->
+
+                    <div class="step">
+
+                        <span class="step-number">
+                            03
+                        </span>
+
+                        <div>
+
+                            <h3>
+                                Make the masala
+                            </h3>
+
+                            <p>
+                                Heat oil in a pan and add cumin seeds.
+                                Add chopped onion, ginger-garlic paste
+                                and green chilli. Cook until the onion
+                                becomes soft.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- STEP 4 -->
+
+                    <div class="step">
+
+                        <span class="step-number">
+                            04
+                        </span>
+
+                        <div>
+
+                            <h3>
+                                Add the spinach
+                            </h3>
+
+                            <p>
+                                Add the spinach puree along with tomato,
+                                turmeric and red chilli powder. Stir
+                                well and cook gently for a few minutes.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- STEP 5 -->
+
+                    <div class="step">
+
+                        <span class="step-number">
+                            05
+                        </span>
+
+                        <div>
+
+                            <h3>
+                                Make it creamy
+                            </h3>
+
+                            <p>
+                                Add the paneer cubes and fresh cream.
+                                Sprinkle garam masala and salt. Simmer
+                                gently until the gravy becomes smooth
+                                and creamy.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- STEP 6 -->
+
+                    <div class="step">
+
+                        <span class="step-number">
+                            06
+                        </span>
+
+                        <div>
+
+                            <h3>
+                                Serve warm
+                            </h3>
+
+                            <p>
+                                Turn off the heat and let the curry rest
+                                for a minute. Serve hot with roti,
+                                naan, rice or your favorite side.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RECIPE TIP -->
+
+        <section class="recipe-note">
+
+            <span>✦</span>
+
+            <p>
+                <strong>Palak tip:</strong>
+                Avoid overcooking the spinach after blending.
+                Gentle cooking helps keep the gravy fresh,
+                creamy and beautifully green.
+            </p>
+
+        </section>
+
+
+        <!-- BOTTOM BUTTONS -->
+
+        <div class="bottom-buttons">
+
+            <a href="lunch.html" class="lunch-button">
+                ← Explore More Lunch Recipes
+            </a>
+
+            <a href="index.html" class="home-button">
+                🏠 Back to Home
+            </a>
+
+        </div>
+
+    </main>
+
+
+    <!-- CHANGE MEAL SCRIPT -->
+
+    <script>
+
+        function toggleMeals() {
+
+            const menu = document.getElementById("mealMenu");
+
+            menu.classList.toggle("show");
+
+        }
+
+    </script>
+
+</body>
+
+</html>
