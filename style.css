@@ -13,7 +13,7 @@ body {
 
     background: linear-gradient(135deg,
             #FFF8EE 0%,
-            #FFFFFF 40%,
+            #F8F5EA 45%,
             #FFFFFF 100%);
 
     overflow: hidden;
@@ -23,7 +23,7 @@ body {
 }
 
 .tag {
-    background: rgb(255, 235, 183);
+    background: #F7EACB;
     border-radius: 5%;
     font-size: smaller;
 }
@@ -38,7 +38,7 @@ body {
 
     line-height: 75px;
 
-    color: #202040;
+    color: #173F32;
 
     font-weight: 700;
 }
@@ -46,9 +46,9 @@ body {
 .blueh2 {
 
     background: linear-gradient(90deg,
-            #5B4BFF,
-            #8B5CF6,
-            #A855F7);
+            #315F48,
+            #4F8A59,
+            #8FBE72);
 
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -60,7 +60,7 @@ body {
 
     font-size: 18px;
 
-    color: #6B7280;
+    color: #5F6F65;
 
     line-height: 30px;
 }
@@ -133,7 +133,7 @@ body {
 
     padding: 14px 14px 14px 26px;
 
-    background: linear-gradient(135deg, hwb(251 22% 38%), #9086d5);
+    background: linear-gradient(135deg, #315F48, #6FAF68);
     color: #fff;
 
     text-decoration: none;
@@ -142,10 +142,10 @@ body {
 
     border-radius: 50px;
 
-    box-shadow: 0 10px 25px rgba(93, 75, 203, .25);
+    box-shadow: 0 10px 25px rgba(49, 95, 72, .25);
 
     transition: .35s ease;
-    box-shadow: 2px 2px 2px 1px  hwb(250 18% 57%);
+    box-shadow: 0 8px 20px rgba(49, 95, 72, .25);
 }
 
 .start-btn i {
@@ -166,7 +166,7 @@ body {
 
 .start-btn:hover {
     transform: translateY(-3px);
-    box-shadow: 0 15px 35px rgba(93, 75, 203, .35);
+    box-shadow: 0 15px 35px rgba(49, 95, 72, .35);
 }
 
 .start-btn:hover i {
@@ -187,10 +187,10 @@ body {
     margin-top: 40px;
     margin-left: 70px;
 
-    background: linear-gradient(135deg, #8B5CF6, #6D5EF9);
+    background: linear-gradient(135deg, #315F48, #4F8A59);
     border-radius: 25px;
 
-    box-shadow: 0 18px 35px rgba(109, 94, 249, 0.3);
+    box-shadow: 0 18px 35px rgba(49, 95, 72, 0.25);
 }
 
 /* Individual Cards */
@@ -249,11 +249,14 @@ body {
 
     height: 100vh;
 
-    background: #eef7ff;
+    background: linear-gradient(135deg,
+            #FFF8EE 0%,
+            #F8F5EA 50%,
+            #FFFFFF 100%);
 
     overflow: hidden;
 
-    font-family: Arial, sans-serif;
+    font-family: 'Poppins', sans-serif;
 
 }
 
