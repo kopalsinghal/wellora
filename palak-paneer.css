@@ -1,431 +1,875 @@
-<!DOCTYPE html>
-<html lang="en">
+/* =========================================================
+   CREAMY PALAK PANEER RECIPE PAGE
+========================================================= */
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-    <title>Creamy Palak Paneer | Lunch Recipes</title>
+html {
+    scroll-behavior: smooth;
+}
 
-    <link rel="stylesheet" href="creamy-palak-paneer.css">
-</head>
+body {
+    background: #f8fcf5;
+    color: #37402f;
+    font-family: Arial, Helvetica, sans-serif;
+}
 
-<body>
 
-    <main class="recipe-page">
+/* =========================================================
+   MAIN PAGE
+========================================================= */
 
-        <!-- CHANGE MEAL -->
+.recipe-page {
+    position: relative;
 
-        <div class="meal-switcher">
+    width: 90%;
+    max-width: 1200px;
 
-            <button class="meal-switch-btn" onclick="toggleMeals()">
-                🍽 Change Meal
-            </button>
+    margin: auto;
 
-            <div class="meal-menu" id="mealMenu">
+    padding: 55px 0 100px;
+}
 
-                <a href="index.html">
-                    🏠 Home
-                </a>
 
-                <a href="breakfast.html">
-                    ☀️ Breakfast
-                </a>
+/* =========================================================
+   CHANGE MEAL BUTTON
+========================================================= */
 
-                <a href="lunch.html" class="active">
-                    🥗 Lunch
-                </a>
+.meal-switcher {
+    position: absolute;
 
-                <a href="dinner.html">
-                    🌙 Dinner
-                </a>
+    top: 55px;
+    right: 5%;
 
-                <a href="snack.html">
-                    🍓 Snacks
-                </a>
+    z-index: 1000;
+}
 
-            </div>
+.meal-switch-btn {
+    border: 1px solid #cdddb9;
 
-        </div>
+    background: #ffffff;
 
+    color: #607449;
 
-        <!-- BACK TO LUNCH -->
+    padding: 13px 21px;
 
-        <a href="lunch.html" class="back-button">
-            ← Back to Lunch
-        </a>
+    border-radius: 50px;
 
+    font-size: 17px;
+    font-weight: 700;
 
-        <!-- HERO SECTION -->
+    cursor: pointer;
 
-        <section class="recipe-hero">
+    box-shadow: 0 8px 25px rgba(65, 95, 45, 0.08);
 
-            <div class="recipe-image">
+    transition: all 0.3s ease;
+}
 
-                <img
-                    src="creamy-palak-paneer.jpg"
-                    alt="Creamy Palak Paneer"
-                >
+.meal-switch-btn:hover {
+    background: #eef6e7;
 
-            </div>
+    border-color: #afc998;
 
+    transform: translateY(-3px);
 
-            <div class="recipe-intro">
+    box-shadow: 0 12px 28px rgba(65, 95, 45, 0.12);
+}
 
-                <span class="recipe-label">
-                    CREAMY • NUTRITIOUS • COMFORTING
-                </span>
 
-                <h1>
-                    Creamy Palak Paneer
-                </h1>
+/* =========================================================
+   MEAL DROPDOWN
+========================================================= */
 
-                <p class="intro-text">
-                    Soft paneer cubes simmered in a smooth, creamy
-                    spinach gravy with aromatic spices. A wholesome
-                    and flavorful classic that makes lunch feel
-                    extra special.
-                </p>
+.meal-menu {
+    position: absolute;
 
+    top: 58px;
+    right: 0;
 
-                <!-- RECIPE INFO -->
+    width: 190px;
 
-                <div class="recipe-info">
+    padding: 9px;
 
-                    <div class="info-box">
-                        <span>PREP</span>
-                        <strong>15 min</strong>
-                    </div>
+    background: #ffffff;
 
-                    <div class="info-box">
-                        <span>COOK</span>
-                        <strong>25 min</strong>
-                    </div>
+    border: 1px solid #dce8d3;
 
-                    <div class="info-box">
-                        <span>SERVES</span>
-                        <strong>2–3</strong>
-                    </div>
+    border-radius: 18px;
 
-                </div>
+    box-shadow: 0 15px 40px rgba(55, 80, 40, 0.14);
 
-            </div>
+    opacity: 0;
+    visibility: hidden;
 
-        </section>
+    transform: translateY(-8px);
 
+    transition: all 0.25s ease;
+}
 
-        <!-- RECIPE CONTENT -->
+.meal-menu.show {
+    opacity: 1;
 
-        <section class="recipe-content">
+    visibility: visible;
 
+    transform: translateY(0);
+}
 
-            <!-- INGREDIENTS -->
+.meal-menu a {
+    display: block;
 
-            <div class="ingredients-section">
+    padding: 12px 15px;
 
-                <span class="section-label">
-                    WHAT YOU'LL NEED
-                </span>
+    border-radius: 12px;
 
-                <h2>
-                    Ingredients
-                </h2>
+    color: #596250;
 
-                <ul class="ingredients-list">
+    text-decoration: none;
 
-                    <li>
-                        <span>Paneer</span>
-                        <strong>200 g</strong>
-                    </li>
+    font-size: 17px;
 
-                    <li>
-                        <span>Fresh spinach</span>
-                        <strong>250 g</strong>
-                    </li>
+    font-weight: 600;
 
-                    <li>
-                        <span>Onion</span>
-                        <strong>1 medium</strong>
-                    </li>
+    transition: all 0.25s ease;
+}
 
-                    <li>
-                        <span>Tomato</span>
-                        <strong>1 medium</strong>
-                    </li>
+.meal-menu a:hover {
+    background: #eef6e7;
 
-                    <li>
-                        <span>Ginger-garlic paste</span>
-                        <strong>1 tsp</strong>
-                    </li>
+    color: #637d4d;
 
-                    <li>
-                        <span>Green chilli</span>
-                        <strong>1</strong>
-                    </li>
+    transform: translateX(3px);
+}
 
-                    <li>
-                        <span>Fresh cream</span>
-                        <strong>2 tbsp</strong>
-                    </li>
+.meal-menu a.active {
+    background: #dfecd6;
 
-                    <li>
-                        <span>Cumin seeds</span>
-                        <strong>½ tsp</strong>
-                    </li>
+    color: #5e7849;
 
-                    <li>
-                        <span>Turmeric powder</span>
-                        <strong>¼ tsp</strong>
-                    </li>
+    font-weight: 800;
+}
 
-                    <li>
-                        <span>Red chilli powder</span>
-                        <strong>½ tsp</strong>
-                    </li>
 
-                    <li>
-                        <span>Garam masala</span>
-                        <strong>½ tsp</strong>
-                    </li>
+/* =========================================================
+   BACK TO LUNCH
+========================================================= */
 
-                    <li>
-                        <span>Oil or ghee</span>
-                        <strong>1 tbsp</strong>
-                    </li>
+.back-button {
+    display: inline-flex;
 
-                    <li>
-                        <span>Salt</span>
-                        <strong>To taste</strong>
-                    </li>
+    align-items: center;
 
-                </ul>
+    gap: 10px;
 
-            </div>
+    color: #607449;
 
+    text-decoration: none;
 
-            <!-- INSTRUCTIONS -->
+    font-size: 19px;
 
-            <div class="instructions-section">
+    font-weight: 700;
 
-                <span class="section-label">
-                    LET'S MAKE IT
-                </span>
+    margin-bottom: 45px;
 
-                <h2>
-                    How to Make It
-                </h2>
+    transition: 0.3s ease;
+}
 
+.back-button:hover {
+    color: #7f9b65;
 
-                <div class="steps">
+    transform: translateX(-6px);
+}
 
 
-                    <!-- STEP 1 -->
+/* =========================================================
+   HERO SECTION
+========================================================= */
 
-                    <div class="step">
+.recipe-hero {
+    display: grid;
 
-                        <span class="step-number">
-                            01
-                        </span>
+    grid-template-columns: 1.1fr 0.9fr;
 
-                        <div>
+    gap: 65px;
 
-                            <h3>
-                                Blanch the spinach
-                            </h3>
+    align-items: center;
 
-                            <p>
-                                Wash the spinach thoroughly and blanch
-                                it in hot water for a few minutes.
-                                Transfer it to cold water and then
-                                blend into a smooth green puree.
-                            </p>
+    margin-bottom: 105px;
+}
 
-                        </div>
 
-                    </div>
+/* =========================================================
+   RECIPE IMAGE
+========================================================= */
 
+.recipe-image {
+    width: 100%;
 
-                    <!-- STEP 2 -->
+    height: 530px;
 
-                    <div class="step">
+    overflow: hidden;
 
-                        <span class="step-number">
-                            02
-                        </span>
+    border-radius: 36px;
 
-                        <div>
+    background: #e5efdc;
 
-                            <h3>
-                                Prepare the paneer
-                            </h3>
+    box-shadow: 0 25px 60px rgba(65, 95, 45, 0.14);
+}
 
-                            <p>
-                                Cut the paneer into bite-sized cubes.
-                                Lightly sauté the cubes in a little oil
-                                until they are lightly golden. Keep them
-                                aside.
-                            </p>
+.recipe-image img {
+    width: 100%;
+    height: 100%;
 
-                        </div>
+    display: block;
 
-                    </div>
+    object-fit: cover;
 
+    transition: transform 0.7s ease;
+}
 
-                    <!-- STEP 3 -->
+.recipe-image:hover img {
+    transform: scale(1.05);
+}
 
-                    <div class="step">
 
-                        <span class="step-number">
-                            03
-                        </span>
+/* =========================================================
+   RECIPE LABEL
+========================================================= */
 
-                        <div>
+.recipe-label {
+    display: inline-block;
 
-                            <h3>
-                                Make the masala
-                            </h3>
+    color: #607449;
 
-                            <p>
-                                Heat oil in a pan and add cumin seeds.
-                                Add chopped onion, ginger-garlic paste
-                                and green chilli. Cook until the onion
-                                becomes soft.
-                            </p>
+    font-size: 20px;
 
-                        </div>
+    font-weight: 800;
 
-                    </div>
+    letter-spacing: 2.5px;
 
+    margin-bottom: 22px;
+}
 
-                    <!-- STEP 4 -->
 
-                    <div class="step">
+/* =========================================================
+   TITLE
+========================================================= */
 
-                        <span class="step-number">
-                            04
-                        </span>
+.recipe-intro h1 {
+    font-family: Georgia, "Times New Roman", serif;
 
-                        <div>
+    font-size: clamp(55px, 6vw, 80px);
 
-                            <h3>
-                                Add the spinach
-                            </h3>
+    line-height: 1.03;
 
-                            <p>
-                                Add the spinach puree along with tomato,
-                                turmeric and red chilli powder. Stir
-                                well and cook gently for a few minutes.
-                            </p>
+    font-weight: 500;
 
-                        </div>
+    letter-spacing: -2.5px;
 
-                    </div>
+    color: #35402e;
 
+    margin-bottom: 28px;
+}
 
-                    <!-- STEP 5 -->
 
-                    <div class="step">
+/* =========================================================
+   INTRO TEXT
+========================================================= */
 
-                        <span class="step-number">
-                            05
-                        </span>
+.intro-text {
+    color: #697363;
 
-                        <div>
+    font-size: 23px;
 
-                            <h3>
-                                Make it creamy
-                            </h3>
+    line-height: 1.75;
 
-                            <p>
-                                Add the paneer cubes and fresh cream.
-                                Sprinkle garam masala and salt. Simmer
-                                gently until the gravy becomes smooth
-                                and creamy.
-                            </p>
+    max-width: 570px;
 
-                        </div>
+    margin-bottom: 40px;
+}
 
-                    </div>
 
+/* =========================================================
+   RECIPE INFO
+========================================================= */
 
-                    <!-- STEP 6 -->
+.recipe-info {
+    display: flex;
 
-                    <div class="step">
+    gap: 14px;
+}
 
-                        <span class="step-number">
-                            06
-                        </span>
+.info-box {
+    min-width: 115px;
 
-                        <div>
+    padding: 18px 16px;
 
-                            <h3>
-                                Serve warm
-                            </h3>
+    background: #ffffff;
 
-                            <p>
-                                Turn off the heat and let the curry rest
-                                for a minute. Serve hot with roti,
-                                naan, rice or your favorite side.
-                            </p>
+    border: 1px solid #dce7d4;
 
-                        </div>
+    border-radius: 18px;
 
-                    </div>
+    text-align: center;
 
-                </div>
+    transition: 0.3s ease;
+}
 
-            </div>
+.info-box:hover {
+    transform: translateY(-5px);
 
-        </section>
+    border-color: #b9cfaa;
 
+    box-shadow: 0 12px 28px rgba(65, 95, 45, 0.09);
+}
 
-        <!-- RECIPE TIP -->
+.info-box span {
+    display: block;
 
-        <section class="recipe-note">
+    color: #849177;
 
-            <span>✦</span>
+    font-size: 13px;
 
-            <p>
-                <strong>Palak tip:</strong>
-                Avoid overcooking the spinach after blending.
-                Gentle cooking helps keep the gravy fresh,
-                creamy and beautifully green.
-            </p>
+    font-weight: 800;
 
-        </section>
+    letter-spacing: 1.5px;
 
+    margin-bottom: 8px;
+}
 
-        <!-- BOTTOM BUTTONS -->
+.info-box strong {
+    color: #48553e;
 
-        <div class="bottom-buttons">
+    font-size: 18px;
+}
 
-            <a href="lunch.html" class="lunch-button">
-                ← Explore More Lunch Recipes
-            </a>
 
-            <a href="index.html" class="home-button">
-                🏠 Back to Home
-            </a>
+/* =========================================================
+   RECIPE CONTENT
+========================================================= */
 
-        </div>
+.recipe-content {
+    display: grid;
 
-    </main>
+    grid-template-columns: 0.75fr 1.25fr;
 
+    gap: 80px;
 
-    <!-- CHANGE MEAL SCRIPT -->
+    padding-top: 10px;
+}
 
-    <script>
 
-        function toggleMeals() {
+/* =========================================================
+   SECTION LABEL
+========================================================= */
 
-            const menu = document.getElementById("mealMenu");
+.section-label {
+    color: #607449;
 
-            menu.classList.toggle("show");
+    font-size: 15px;
 
-        }
+    font-weight: 800;
 
-    </script>
+    letter-spacing: 2px;
+}
 
-</body>
 
-</html>
+/* =========================================================
+   SECTION HEADINGS
+========================================================= */
+
+.recipe-content h2 {
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 48px;
+
+    font-weight: 500;
+
+    color: #35402e;
+
+    margin-top: 12px;
+
+    margin-bottom: 32px;
+}
+
+
+/* =========================================================
+   INGREDIENTS
+========================================================= */
+
+.ingredients-section {
+    background: #ffffff;
+
+    border: 1px solid #dfe8d8;
+
+    border-radius: 30px;
+
+    padding: 38px 34px;
+
+    height: fit-content;
+
+    box-shadow: 0 12px 40px rgba(60, 90, 45, 0.05);
+}
+
+.ingredients-list {
+    list-style: none;
+}
+
+.ingredients-list li {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 25px;
+
+    padding: 18px 0;
+
+    border-bottom: 1px solid #edf2e9;
+
+    color: #5d6658;
+
+    font-size: 19px;
+}
+
+.ingredients-list li:last-child {
+    border-bottom: none;
+}
+
+.ingredients-list strong {
+    color: #607449;
+
+    font-size: 17px;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   STEPS
+========================================================= */
+
+.steps {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 42px;
+}
+
+.step {
+    display: grid;
+
+    grid-template-columns: 62px 1fr;
+
+    gap: 22px;
+
+    align-items: start;
+}
+
+
+/* =========================================================
+   STEP NUMBER
+========================================================= */
+
+.step-number {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 58px;
+    height: 58px;
+
+    border-radius: 50%;
+
+    background: #e2eed9;
+
+    color: #607449;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+    transition: 0.3s ease;
+}
+
+.step:hover .step-number {
+    background: #607449;
+
+    color: #ffffff;
+
+    transform: rotate(5deg);
+}
+
+
+/* =========================================================
+   STEP HEADING
+========================================================= */
+
+.step h3 {
+    font-family: Georgia, "Times New Roman", serif;
+
+    color: #3e4a35;
+
+    font-size: 29px;
+
+    font-weight: 500;
+
+    margin-bottom: 10px;
+}
+
+
+/* =========================================================
+   STEP TEXT
+========================================================= */
+
+.step p {
+    color: #6b7465;
+
+    font-size: 19px;
+
+    line-height: 1.85;
+
+    max-width: 700px;
+}
+
+
+/* =========================================================
+   RECIPE TIP
+========================================================= */
+
+.recipe-note {
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+
+    margin-top: 70px;
+
+    padding: 16px 28px;
+
+    background-color: #edf5e7;
+
+    border: 1px solid #d7e6cd;
+
+    border-radius: 18px;
+
+    min-height: 0;
+}
+
+.recipe-note span {
+    color: #607449;
+
+    font-size: 25px;
+
+    flex-shrink: 0;
+}
+
+.recipe-note p {
+    color: #5f685a;
+
+    font-size: 18px;
+
+    line-height: 1.45;
+
+    margin: 0;
+}
+
+
+/* =========================================================
+   BOTTOM BUTTONS
+========================================================= */
+
+.bottom-buttons {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 18px;
+
+    margin-top: 60px;
+}
+
+.bottom-buttons a {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 17px 28px;
+
+    border-radius: 50px;
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition: all 0.35s ease;
+}
+
+
+/* =========================================================
+   LUNCH BUTTON
+========================================================= */
+
+.lunch-button {
+    border: 1px solid #b9cdaa;
+
+    color: #607449;
+
+    background: transparent;
+}
+
+.lunch-button:hover {
+    background: #607449;
+
+    color: #ffffff;
+
+    border-color: #607449;
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 14px 30px rgba(65, 95, 45, 0.16);
+}
+
+
+/* =========================================================
+   HOME BUTTON
+========================================================= */
+
+.home-button {
+    border: 1px solid #d9e3d2;
+
+    background: #ffffff;
+
+    color: #536449;
+
+    box-shadow: 0 8px 20px rgba(65, 95, 45, 0.06);
+}
+
+.home-button:hover {
+    background: #edf5e8;
+
+    border-color: #b9cdaa;
+
+    color: #607449;
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 14px 30px rgba(65, 95, 45, 0.12);
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .meal-switcher {
+        position: static;
+
+        margin-bottom: 25px;
+    }
+
+    .recipe-hero {
+        grid-template-columns: 1fr;
+
+        gap: 45px;
+    }
+
+    .recipe-image {
+        height: 450px;
+    }
+
+    .recipe-content {
+        grid-template-columns: 1fr;
+
+        gap: 60px;
+    }
+
+    .ingredients-section {
+        max-width: 700px;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .recipe-page {
+        width: 92%;
+
+        padding: 35px 0 70px;
+    }
+
+    .meal-switcher {
+        margin-bottom: 25px;
+    }
+
+    .meal-switch-btn {
+        padding: 10px 15px;
+
+        font-size: 15px;
+    }
+
+    .meal-menu {
+        width: 175px;
+    }
+
+    .meal-menu a {
+        font-size: 16px;
+
+        padding: 11px 13px;
+    }
+
+    .back-button {
+        font-size: 17px;
+
+        margin-bottom: 32px;
+    }
+
+    .recipe-hero {
+        gap: 35px;
+
+        margin-bottom: 70px;
+    }
+
+    .recipe-image {
+        height: 330px;
+
+        border-radius: 27px;
+    }
+
+    .recipe-label {
+        font-size: 15px;
+
+        letter-spacing: 1.8px;
+    }
+
+    .recipe-intro h1 {
+        font-size: 50px;
+
+        letter-spacing: -1.5px;
+    }
+
+    .intro-text {
+        font-size: 19px;
+
+        line-height: 1.75;
+    }
+
+    .recipe-info {
+        gap: 9px;
+    }
+
+    .info-box {
+        min-width: 95px;
+
+        padding: 15px 10px;
+    }
+
+    .info-box strong {
+        font-size: 16px;
+    }
+
+    .recipe-content {
+        gap: 50px;
+    }
+
+    .recipe-content h2 {
+        font-size: 39px;
+    }
+
+    .ingredients-section {
+        padding: 28px 23px;
+
+        border-radius: 24px;
+    }
+
+    .ingredients-list li {
+        font-size: 17px;
+
+        padding: 16px 0;
+    }
+
+    .ingredients-list strong {
+        font-size: 15px;
+    }
+
+    .step {
+        grid-template-columns: 48px 1fr;
+
+        gap: 16px;
+    }
+
+    .step-number {
+        width: 46px;
+
+        height: 46px;
+
+        font-size: 15px;
+    }
+
+    .step h3 {
+        font-size: 24px;
+    }
+
+    .step p {
+        font-size: 17px;
+
+        line-height: 1.75;
+    }
+
+    .recipe-note {
+        margin-top: 55px;
+
+        padding: 14px 18px;
+
+        gap: 12px;
+
+        border-radius: 16px;
+    }
+
+    .recipe-note span {
+        font-size: 22px;
+    }
+
+    .recipe-note p {
+        font-size: 16px;
+
+        line-height: 1.5;
+    }
+
+    .bottom-buttons {
+        flex-direction: column;
+
+        gap: 12px;
+
+        margin-top: 50px;
+    }
+
+    .bottom-buttons a {
+        width: 100%;
+
+        font-size: 16px;
+
+        padding: 15px 22px;
+    }
+}
